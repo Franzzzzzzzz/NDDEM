@@ -5,6 +5,7 @@ import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GUI } from 'three/examples/jsm/libs/lil-gui.module.min.js';
 
 import * as SPHERES from "../libs/SphereHandler.js"
+import * as CGHANDLER from '../libs/CGHandler.js';
 
 var urlParams = new URLSearchParams(window.location.search);
 
@@ -35,7 +36,8 @@ var params = {
     H_cur: 0,
     d4: { cur: 0 },
     d5: { cur: 0 },
-    size_ratio: 2,
+    size_ratio: 1.5,
+    r_min: 0.5/1.5, 
     r_max: 0.5,
     omega: 5, // rotation rate
     lut: 'Size',
@@ -44,6 +46,14 @@ var params = {
     omegamax: 20, // max rotation rate to colour by
     wallremoved: false,
     damping: 0.01,
+    particle_density: material_density,
+    
+    cg_field: 'Density',
+    quality: 5,
+    cg_width: 200,
+    cg_height: 20,
+    cg_opacity: 0.0,
+    cg_window_size: 3,
 }
 
 function update_params() {
@@ -153,6 +163,7 @@ async function init() {
 
 
     SPHERES.add_spheres(S, params, scene);
+    CGHANDLER.add_cg_mesh_translate(params.H, params.LL, params.H/2, params.LL/2, -params.D-params.r_max, scene);
     //
 
     renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -184,12 +195,19 @@ async function init() {
     gui.width = 300;
 
     gui.add(params, 'H', 5, 30, 1).name('Height').listen().onChange(reset_domain_and_particles);
-    gui.add(params, 'size_ratio', 1, 3, 0.1).name('Size ratio').listen().onChange(reset_domain_and_particles);
+    //gui.add(params, 'size_ratio', 1, 3, 0.1).name('Size ratio').listen().onChange(reset_domain_and_particles);
     gui.add(params, 'damping', 0, 0.02, 0.001).name('Damping').listen().onChange(() => {
         S.simu_interpret_command("set damping " + String(params.damping));
     });
-    gui.add(params, 'wallremoved').name('Remove the dam wall').listen().onChange(move_dam_wall);
 
+    gui.add(params, 'cg_opacity', 0, 1).name('Coarse grain opacity').listen();
+    gui.add(params, 'cg_field', ['Density', 'Velocity', 'Pressure', 'Horizontal Stress', 'Vertical Stress', 'Shear stress']).name('Field').listen();
+    gui.add(params, 'cg_window_size', 0.5, 6).name('Window size (radii)').listen().onChange(() => {
+            update_cg_params(S, params);
+        });
+        
+    gui.add(params, 'wallremoved').name('Remove the dam wall').listen().onChange(move_dam_wall);
+    
     controls = new OrbitControls(camera, renderer.domElement);
     controls.target.y = params.L / 2.;
     controls.target.x = params.H / 2.;
@@ -224,6 +242,29 @@ function move_dam_wall() {
     }
     S.simu_interpret_command("gravity " + String(-100 * Math.cos(theta)) + " 0 " + String(-100 * Math.sin(theta)));
     S.simu_interpret_command("boundary 2 WALL -" + String(params.D) + " " + String(params.D));
+}
+
+function update_cg_params(S, params) {
+    var cgparam = {};
+    cgparam["file"] = [{ "filename": "none", "content": "particles", "format": "interactive", "number": 1 }];
+    cgparam["boxes"] = [params.cg_height, params.cg_width, 1];
+    // cgparam["boundaries"]=[[-params.L,-params.L,-params.L],[params.L,params.L,params.L]] ;
+    cgparam["boundaries"] = [
+        [0, 0, -params.D],
+        [params.H, params.LL, params.D]];
+    cgparam["window size"] = params.cg_window_size * params.average_radius;
+    cgparam["skip"] = 0;
+    cgparam["max time"] = 1;
+    cgparam["time average"] = "None";
+    cgparam["fields"] = ["RHO", "VAVG", "TC", "Pressure", "Shear stress"];
+    cgparam["periodicity"] = [false, false, true];
+    cgparam["window"] = "LucyNDperiodic";
+    cgparam["dimension"] = 3;
+
+
+    // console.log(JSON.stringify(cgparam)) ;
+    S.cg_param_from_json_string(JSON.stringify(cgparam));
+    S.cg_setup_CG();
 }
 
 function reset_domain_and_particles() {
@@ -285,6 +326,8 @@ function animate() {
     SPHERES.move_spheres(S, params);
 
     S.simu_step_forward(5);
+    CGHANDLER.update_2d_cg_field(S, params);
+    
     controls.update();
 
     renderer.render(scene, camera);
@@ -349,4 +392,6 @@ function finish_setup() {
     S.simu_interpret_command("set dt " + String(tc / 20));
     S.simu_interpret_command("auto skin");
     S.simu_finalise_init();
+    
+    update_cg_params(S, params);
 }
