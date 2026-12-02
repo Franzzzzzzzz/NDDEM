@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>NDDEM: Simulation&lt; d &gt; Class Template Reference</title>
+<title>NDDEM: Simulation&lt; d, inertiatensor &gt; Class Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -66,7 +66,7 @@ $(function() {
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="classSimulation-members.html">List of all members</a>  </div>
   <div class="headertitle">
-<div class="title">Simulation&lt; d &gt; Class Template Reference<div class="ingroups"><a class="el" href="group__DEM.html">Discrete Element Simulations</a></div></div>  </div>
+<div class="title">Simulation&lt; d, inertiatensor &gt; Class Template Reference<div class="ingroups"><a class="el" href="group__DEM.html">Discrete Element Simulations</a></div></div>  </div>
 </div><!--header-->
 <div class="contents">
 
@@ -74,175 +74,175 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aa7805236cf540735118948c270e64bc5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#aa7805236cf540735118948c270e64bc5">save_restart</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> std::string &amp;filename)</td></tr>
-<tr class="separator:aa7805236cf540735118948c270e64bc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:affb992f0227a3a877585b02f39d1c2f1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#affb992f0227a3a877585b02f39d1c2f1">load_restart</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> std::string &amp;filename)</td></tr>
-<tr class="separator:affb992f0227a3a877585b02f39d1c2f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2b6b9a933b490d12420fbf2eaa38a80c"><td class="memTemplParams" colspan="2">template&lt;class Archive &gt; </td></tr>
-<tr class="memitem:a2b6b9a933b490d12420fbf2eaa38a80c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classSimulation.html#a2b6b9a933b490d12420fbf2eaa38a80c">serialize</a> (Archive &amp;ar)</td></tr>
-<tr class="separator:a2b6b9a933b490d12420fbf2eaa38a80c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a85783d8fe6508bc90f4455f69c65ceee"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a85783d8fe6508bc90f4455f69c65ceee">Simulation</a> (int NN)</td></tr>
-<tr class="separator:a85783d8fe6508bc90f4455f69c65ceee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4aa574e603c9a9013d4663a51cc53df7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a4aa574e603c9a9013d4663a51cc53df7">init_from_file</a> (char filename[])</td></tr>
-<tr class="memdesc:a4aa574e603c9a9013d4663a51cc53df7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise the simulation from a file.  <a href="classSimulation.html#a4aa574e603c9a9013d4663a51cc53df7">More...</a><br /></td></tr>
-<tr class="separator:a4aa574e603c9a9013d4663a51cc53df7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gae5dc1304be206295da37e4045d95b3a9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gae5dc1304be206295da37e4045d95b3a9">finalise_init</a> ()</td></tr>
-<tr class="memdesc:gae5dc1304be206295da37e4045d95b3a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tell NDDEM that the simulations are now initialised and we can start running.  <a href="group__API.html#gae5dc1304be206295da37e4045d95b3a9">More...</a><br /></td></tr>
-<tr class="separator:gae5dc1304be206295da37e4045d95b3a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga35da1ce034dd12fa4e52df7308b4a2c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga35da1ce034dd12fa4e52df7308b4a2c5">interpret_command</a> (string in)</td></tr>
-<tr class="memdesc:ga35da1ce034dd12fa4e52df7308b4a2c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interpret individual script command from string.  <a href="group__API.html#ga35da1ce034dd12fa4e52df7308b4a2c5">More...</a><br /></td></tr>
-<tr class="separator:ga35da1ce034dd12fa4e52df7308b4a2c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af2e37424452fc0690285d330c1290805"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#af2e37424452fc0690285d330c1290805">step_forward_all</a> ()</td></tr>
-<tr class="memdesc:af2e37424452fc0690285d330c1290805"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run the whole simulation as defined in the input script.  <a href="classSimulation.html#af2e37424452fc0690285d330c1290805">More...</a><br /></td></tr>
-<tr class="separator:af2e37424452fc0690285d330c1290805"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga3e04516c50d59dfa46615be8c0253fe1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga3e04516c50d59dfa46615be8c0253fe1">step_forward</a> (int nt)</td></tr>
-<tr class="memdesc:ga3e04516c50d59dfa46615be8c0253fe1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the simulation for nt steps (actual duration nt*dt).  <a href="group__API.html#ga3e04516c50d59dfa46615be8c0253fe1">More...</a><br /></td></tr>
-<tr class="separator:ga3e04516c50d59dfa46615be8c0253fe1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga8f4a717588a487f02fd6226b31d31753"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga8f4a717588a487f02fd6226b31d31753">finalise</a> ()</td></tr>
-<tr class="memdesc:ga8f4a717588a487f02fd6226b31d31753"><td class="mdescLeft">&#160;</td><td class="mdescRight">Settles the simulation, closing open files etc.  <a href="group__API.html#ga8f4a717588a487f02fd6226b31d31753">More...</a><br /></td></tr>
-<tr class="separator:ga8f4a717588a487f02fd6226b31d31753"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaa4e2e6cd2041a98f4a7f3be44ca0a952"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gaa4e2e6cd2041a98f4a7f3be44ca0a952">getX</a> ()</td></tr>
-<tr class="memdesc:gaa4e2e6cd2041a98f4a7f3be44ca0a952"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of locations.  <a href="group__API.html#gaa4e2e6cd2041a98f4a7f3be44ca0a952">More...</a><br /></td></tr>
-<tr class="separator:gaa4e2e6cd2041a98f4a7f3be44ca0a952"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga20074ac9cd0ec5ca599cca8e38a619be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga20074ac9cd0ec5ca599cca8e38a619be">getRadii</a> ()</td></tr>
-<tr class="memdesc:ga20074ac9cd0ec5ca599cca8e38a619be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of radii.  <a href="group__API.html#ga20074ac9cd0ec5ca599cca8e38a619be">More...</a><br /></td></tr>
-<tr class="separator:ga20074ac9cd0ec5ca599cca8e38a619be"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga04e90115f462996d131656184e22cd91"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga04e90115f462996d131656184e22cd91">setRadius</a> (int id, double <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431ae4fe62e6806a7eeb5dbb66ab0544f80a">radius</a>)</td></tr>
-<tr class="memdesc:ga04e90115f462996d131656184e22cd91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the radius of a specific particle.  <a href="group__API.html#ga04e90115f462996d131656184e22cd91">More...</a><br /></td></tr>
-<tr class="separator:ga04e90115f462996d131656184e22cd91"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga42f68de4b70af6034f0e3430ad18fcde"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga42f68de4b70af6034f0e3430ad18fcde">setMass</a> (int id, double <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431afe1b18e2fd39f763316753b044fbdb78">mass</a>)</td></tr>
-<tr class="memdesc:ga42f68de4b70af6034f0e3430ad18fcde"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the mass of a specific particle.  <a href="group__API.html#ga42f68de4b70af6034f0e3430ad18fcde">More...</a><br /></td></tr>
-<tr class="separator:ga42f68de4b70af6034f0e3430ad18fcde"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaa57130c2c3d31246fe6f087939f87d7d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gaa57130c2c3d31246fe6f087939f87d7d">getVelocity</a> ()</td></tr>
-<tr class="memdesc:gaa57130c2c3d31246fe6f087939f87d7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of velocities.  <a href="group__API.html#gaa57130c2c3d31246fe6f087939f87d7d">More...</a><br /></td></tr>
-<tr class="separator:gaa57130c2c3d31246fe6f087939f87d7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga51c1605a1f0cac80695e7850056422b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga51c1605a1f0cac80695e7850056422b4">getRotationRate</a> ()</td></tr>
-<tr class="memdesc:ga51c1605a1f0cac80695e7850056422b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of orientation rate.  <a href="group__API.html#ga51c1605a1f0cac80695e7850056422b4">More...</a><br /></td></tr>
-<tr class="separator:ga51c1605a1f0cac80695e7850056422b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga3fff43acc78aa3bf5de10fbe46df45f4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga3fff43acc78aa3bf5de10fbe46df45f4">getContactForce</a> ()</td></tr>
-<tr class="memdesc:ga3fff43acc78aa3bf5de10fbe46df45f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED: Use getContactInfo with the appropriate flags instead. Expose the array of particle id and normal forces.  <a href="group__API.html#ga3fff43acc78aa3bf5de10fbe46df45f4">More...</a><br /></td></tr>
-<tr class="separator:ga3fff43acc78aa3bf5de10fbe46df45f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gacf657d700335b5cad0f3335f09cd6ae9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gacf657d700335b5cad0f3335f09cd6ae9">getContactInfos</a> (int flags)</td></tr>
-<tr class="memdesc:gacf657d700335b5cad0f3335f09cd6ae9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of contact information.  <a href="group__API.html#gacf657d700335b5cad0f3335f09cd6ae9">More...</a><br /></td></tr>
-<tr class="separator:gacf657d700335b5cad0f3335f09cd6ae9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaa6ec0ecda9abd7a427b1593abac657e3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gaa6ec0ecda9abd7a427b1593abac657e3">setVelocity</a> (int id, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a717dc19d2859f49af215c07598ba3fe9">vel</a>)</td></tr>
-<tr class="memdesc:gaa6ec0ecda9abd7a427b1593abac657e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the array of locations.  <a href="group__API.html#gaa6ec0ecda9abd7a427b1593abac657e3">More...</a><br /></td></tr>
-<tr class="separator:gaa6ec0ecda9abd7a427b1593abac657e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaa6bec10d96c3ecfa0fc77e55be14c645"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gaa6bec10d96c3ecfa0fc77e55be14c645">setAngularVelocity</a> (int id, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431ae358f8d850aa0de45e1a1996e67d9bc5">omega</a>)</td></tr>
-<tr class="memdesc:gaa6bec10d96c3ecfa0fc77e55be14c645"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the angular velocity of a single particle.  <a href="group__API.html#gaa6bec10d96c3ecfa0fc77e55be14c645">More...</a><br /></td></tr>
-<tr class="separator:gaa6bec10d96c3ecfa0fc77e55be14c645"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaf535aa713f0757d3acc72651b0bdf3ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gaf535aa713f0757d3acc72651b0bdf3ee">fixParticle</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> loc)</td></tr>
-<tr class="memdesc:gaf535aa713f0757d3acc72651b0bdf3ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a single particle location, velocity, and angular velocity.  <a href="group__API.html#gaf535aa713f0757d3acc72651b0bdf3ee">More...</a><br /></td></tr>
-<tr class="separator:gaf535aa713f0757d3acc72651b0bdf3ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga0eb8934c406d9a1eea3d72142de1cb89"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga0eb8934c406d9a1eea3d72142de1cb89">setFrozen</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>)</td></tr>
-<tr class="memdesc:ga0eb8934c406d9a1eea3d72142de1cb89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Freeze a single particle.  <a href="group__API.html#ga0eb8934c406d9a1eea3d72142de1cb89">More...</a><br /></td></tr>
-<tr class="separator:ga0eb8934c406d9a1eea3d72142de1cb89"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gae92fc2ba0a8d73cf7bc7abd36a917cf1"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gae92fc2ba0a8d73cf7bc7abd36a917cf1">getTime</a> ()</td></tr>
-<tr class="memdesc:gae92fc2ba0a8d73cf7bc7abd36a917cf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the current time.  <a href="group__API.html#gae92fc2ba0a8d73cf7bc7abd36a917cf1">More...</a><br /></td></tr>
-<tr class="separator:gae92fc2ba0a8d73cf7bc7abd36a917cf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac68aababf0ba558de5d808793efb1e6d"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gac68aababf0ba558de5d808793efb1e6d">getGravityAngle</a> ()</td></tr>
-<tr class="memdesc:gac68aababf0ba558de5d808793efb1e6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the current gravity angle.  <a href="group__API.html#gac68aababf0ba558de5d808793efb1e6d">More...</a><br /></td></tr>
-<tr class="separator:gac68aababf0ba558de5d808793efb1e6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga73724a0d7795c0adbad774dbd3d2549b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga73724a0d7795c0adbad774dbd3d2549b">getOrientation</a> ()</td></tr>
-<tr class="memdesc:ga73724a0d7795c0adbad774dbd3d2549b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of orientation.  <a href="group__API.html#ga73724a0d7795c0adbad774dbd3d2549b">More...</a><br /></td></tr>
-<tr class="separator:ga73724a0d7795c0adbad774dbd3d2549b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga105b33f8b9616164a7ecbc33a4950e54"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga105b33f8b9616164a7ecbc33a4950e54">getBoundary</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>)</td></tr>
-<tr class="memdesc:ga105b33f8b9616164a7ecbc33a4950e54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of boundaries.  <a href="group__API.html#ga105b33f8b9616164a7ecbc33a4950e54">More...</a><br /></td></tr>
-<tr class="separator:ga105b33f8b9616164a7ecbc33a4950e54"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae79306d56f91a0c252876be45cbe497c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ae79306d56f91a0c252876be45cbe497c">setBoundary</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> loc)</td></tr>
-<tr class="separator:ae79306d56f91a0c252876be45cbe497c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga17bd0751b4717f8bb7ce3a240775ffc7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga17bd0751b4717f8bb7ce3a240775ffc7">getWallForce</a> ()</td></tr>
-<tr class="memdesc:ga17bd0751b4717f8bb7ce3a240775ffc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of wall forces.  <a href="group__API.html#ga17bd0751b4717f8bb7ce3a240775ffc7">More...</a><br /></td></tr>
-<tr class="separator:ga17bd0751b4717f8bb7ce3a240775ffc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga71ff52efdd0a24b304999c4ca8691eda"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga71ff52efdd0a24b304999c4ca8691eda">setExternalForce</a> (int id, int duration, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> force)</td></tr>
-<tr class="memdesc:ga71ff52efdd0a24b304999c4ca8691eda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set an additional external force on a particle for a certain duration.  <a href="group__API.html#ga71ff52efdd0a24b304999c4ca8691eda">More...</a><br /></td></tr>
-<tr class="separator:ga71ff52efdd0a24b304999c4ca8691eda"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a49c0ea3881c08d52c37992739fd5e71e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a49c0ea3881c08d52c37992739fd5e71e">randomDrop</a> ()</td></tr>
-<tr class="separator:a49c0ea3881c08d52c37992739fd5e71e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6620548a84e3d87da139d7b9ea3f50ce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a6620548a84e3d87da139d7b9ea3f50ce">save_restart</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> std::string &amp;filename)</td></tr>
+<tr class="separator:a6620548a84e3d87da139d7b9ea3f50ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a945e85f96d1fe15bbd46862daea2394a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a945e85f96d1fe15bbd46862daea2394a">load_restart</a> (<a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> std::string &amp;filename)</td></tr>
+<tr class="separator:a945e85f96d1fe15bbd46862daea2394a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a523b721bac0803804fb33c081dfea4a0"><td class="memTemplParams" colspan="2">template&lt;class Archive &gt; </td></tr>
+<tr class="memitem:a523b721bac0803804fb33c081dfea4a0"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classSimulation.html#a523b721bac0803804fb33c081dfea4a0">serialize</a> (Archive &amp;ar)</td></tr>
+<tr class="separator:a523b721bac0803804fb33c081dfea4a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9fc78a226731914f52998f542d6d365"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ab9fc78a226731914f52998f542d6d365">Simulation</a> (int NN)</td></tr>
+<tr class="separator:ab9fc78a226731914f52998f542d6d365"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7054858d96e3ae60e000061e715f136f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a7054858d96e3ae60e000061e715f136f">init_from_file</a> (char filename[])</td></tr>
+<tr class="memdesc:a7054858d96e3ae60e000061e715f136f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise the simulation from a file.  <a href="classSimulation.html#a7054858d96e3ae60e000061e715f136f">More...</a><br /></td></tr>
+<tr class="separator:a7054858d96e3ae60e000061e715f136f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaba63533d763ff6b35c130ca162943aa9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gaba63533d763ff6b35c130ca162943aa9">finalise_init</a> ()</td></tr>
+<tr class="memdesc:gaba63533d763ff6b35c130ca162943aa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tell NDDEM that the simulations are now initialised and we can start running.  <a href="group__API.html#gaba63533d763ff6b35c130ca162943aa9">More...</a><br /></td></tr>
+<tr class="separator:gaba63533d763ff6b35c130ca162943aa9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga914035cd09398c0c50fa675166de5ea3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga914035cd09398c0c50fa675166de5ea3">interpret_command</a> (string in)</td></tr>
+<tr class="memdesc:ga914035cd09398c0c50fa675166de5ea3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interpret individual script command from string.  <a href="group__API.html#ga914035cd09398c0c50fa675166de5ea3">More...</a><br /></td></tr>
+<tr class="separator:ga914035cd09398c0c50fa675166de5ea3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5dc8a1c7447b1daecb684bedd96d7065"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a5dc8a1c7447b1daecb684bedd96d7065">step_forward_all</a> ()</td></tr>
+<tr class="memdesc:a5dc8a1c7447b1daecb684bedd96d7065"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run the whole simulation as defined in the input script.  <a href="classSimulation.html#a5dc8a1c7447b1daecb684bedd96d7065">More...</a><br /></td></tr>
+<tr class="separator:a5dc8a1c7447b1daecb684bedd96d7065"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gafe14b7c10932234891e0424b2d2c2662"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gafe14b7c10932234891e0424b2d2c2662">step_forward</a> (int nt)</td></tr>
+<tr class="memdesc:gafe14b7c10932234891e0424b2d2c2662"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the simulation for nt steps (actual duration nt*dt).  <a href="group__API.html#gafe14b7c10932234891e0424b2d2c2662">More...</a><br /></td></tr>
+<tr class="separator:gafe14b7c10932234891e0424b2d2c2662"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga85824f0e0b93aef373afab3686631100"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga85824f0e0b93aef373afab3686631100">finalise</a> ()</td></tr>
+<tr class="memdesc:ga85824f0e0b93aef373afab3686631100"><td class="mdescLeft">&#160;</td><td class="mdescRight">Settles the simulation, closing open files etc.  <a href="group__API.html#ga85824f0e0b93aef373afab3686631100">More...</a><br /></td></tr>
+<tr class="separator:ga85824f0e0b93aef373afab3686631100"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad9d83a8e0f83edbf0ff896ff4ba0b935"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gad9d83a8e0f83edbf0ff896ff4ba0b935">getX</a> ()</td></tr>
+<tr class="memdesc:gad9d83a8e0f83edbf0ff896ff4ba0b935"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of locations.  <a href="group__API.html#gad9d83a8e0f83edbf0ff896ff4ba0b935">More...</a><br /></td></tr>
+<tr class="separator:gad9d83a8e0f83edbf0ff896ff4ba0b935"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gafc58aa7082d386c836f8d15462f0fc1e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gafc58aa7082d386c836f8d15462f0fc1e">getRadii</a> ()</td></tr>
+<tr class="memdesc:gafc58aa7082d386c836f8d15462f0fc1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of radii.  <a href="group__API.html#gafc58aa7082d386c836f8d15462f0fc1e">More...</a><br /></td></tr>
+<tr class="separator:gafc58aa7082d386c836f8d15462f0fc1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga761155b36b667aa02c1c0829564f6860"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga761155b36b667aa02c1c0829564f6860">setRadius</a> (int id, double <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431ae4fe62e6806a7eeb5dbb66ab0544f80a">radius</a>)</td></tr>
+<tr class="memdesc:ga761155b36b667aa02c1c0829564f6860"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the radius of a specific particle.  <a href="group__API.html#ga761155b36b667aa02c1c0829564f6860">More...</a><br /></td></tr>
+<tr class="separator:ga761155b36b667aa02c1c0829564f6860"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga905d4653262727ab2fcecd4df2f1b4be"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga905d4653262727ab2fcecd4df2f1b4be">setMass</a> (int id, double <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431afe1b18e2fd39f763316753b044fbdb78">mass</a>)</td></tr>
+<tr class="memdesc:ga905d4653262727ab2fcecd4df2f1b4be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the mass of a specific particle.  <a href="group__API.html#ga905d4653262727ab2fcecd4df2f1b4be">More...</a><br /></td></tr>
+<tr class="separator:ga905d4653262727ab2fcecd4df2f1b4be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga8a03b1e2e8d13ccb231552af8f7a824a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga8a03b1e2e8d13ccb231552af8f7a824a">getVelocity</a> ()</td></tr>
+<tr class="memdesc:ga8a03b1e2e8d13ccb231552af8f7a824a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of velocities.  <a href="group__API.html#ga8a03b1e2e8d13ccb231552af8f7a824a">More...</a><br /></td></tr>
+<tr class="separator:ga8a03b1e2e8d13ccb231552af8f7a824a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga15a022fb9054b061f9719736662baed1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga15a022fb9054b061f9719736662baed1">getRotationRate</a> ()</td></tr>
+<tr class="memdesc:ga15a022fb9054b061f9719736662baed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of orientation rate.  <a href="group__API.html#ga15a022fb9054b061f9719736662baed1">More...</a><br /></td></tr>
+<tr class="separator:ga15a022fb9054b061f9719736662baed1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga7ed0bf1f10746e9e24ae4f59e824d0d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga7ed0bf1f10746e9e24ae4f59e824d0d4">getContactForce</a> ()</td></tr>
+<tr class="memdesc:ga7ed0bf1f10746e9e24ae4f59e824d0d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">DEPRECATED: Use getContactInfo with the appropriate flags instead. Expose the array of particle id and normal forces.  <a href="group__API.html#ga7ed0bf1f10746e9e24ae4f59e824d0d4">More...</a><br /></td></tr>
+<tr class="separator:ga7ed0bf1f10746e9e24ae4f59e824d0d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga61687a1ebcfd75ad87676599b5240e1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga61687a1ebcfd75ad87676599b5240e1c">getContactInfos</a> (int flags)</td></tr>
+<tr class="memdesc:ga61687a1ebcfd75ad87676599b5240e1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of contact information.  <a href="group__API.html#ga61687a1ebcfd75ad87676599b5240e1c">More...</a><br /></td></tr>
+<tr class="separator:ga61687a1ebcfd75ad87676599b5240e1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad7de44cd7c37bf16a9dfd9aac9b92f29"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gad7de44cd7c37bf16a9dfd9aac9b92f29">setVelocity</a> (int id, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a717dc19d2859f49af215c07598ba3fe9">vel</a>)</td></tr>
+<tr class="memdesc:gad7de44cd7c37bf16a9dfd9aac9b92f29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the array of locations.  <a href="group__API.html#gad7de44cd7c37bf16a9dfd9aac9b92f29">More...</a><br /></td></tr>
+<tr class="separator:gad7de44cd7c37bf16a9dfd9aac9b92f29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad09283db78baadead0a84c44228ab40a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gad09283db78baadead0a84c44228ab40a">setAngularVelocity</a> (int id, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> <a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431ae358f8d850aa0de45e1a1996e67d9bc5">omega</a>)</td></tr>
+<tr class="memdesc:gad09283db78baadead0a84c44228ab40a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the angular velocity of a single particle.  <a href="group__API.html#gad09283db78baadead0a84c44228ab40a">More...</a><br /></td></tr>
+<tr class="separator:gad09283db78baadead0a84c44228ab40a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gad5a9d583e9de6080ab57cd792e6a24a6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#gad5a9d583e9de6080ab57cd792e6a24a6">fixParticle</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> loc)</td></tr>
+<tr class="memdesc:gad5a9d583e9de6080ab57cd792e6a24a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a single particle location, velocity, and angular velocity.  <a href="group__API.html#gad5a9d583e9de6080ab57cd792e6a24a6">More...</a><br /></td></tr>
+<tr class="separator:gad5a9d583e9de6080ab57cd792e6a24a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga21ff98f9c9b303fbd8b96a80545c05a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga21ff98f9c9b303fbd8b96a80545c05a1">setFrozen</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>)</td></tr>
+<tr class="memdesc:ga21ff98f9c9b303fbd8b96a80545c05a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Freeze a single particle.  <a href="group__API.html#ga21ff98f9c9b303fbd8b96a80545c05a1">More...</a><br /></td></tr>
+<tr class="separator:ga21ff98f9c9b303fbd8b96a80545c05a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6780446e22ef4d8547f502cda35fa640"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga6780446e22ef4d8547f502cda35fa640">getTime</a> ()</td></tr>
+<tr class="memdesc:ga6780446e22ef4d8547f502cda35fa640"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the current time.  <a href="group__API.html#ga6780446e22ef4d8547f502cda35fa640">More...</a><br /></td></tr>
+<tr class="separator:ga6780446e22ef4d8547f502cda35fa640"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga1aa9797e4e48c086fbc40b5e9ba0cfec"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga1aa9797e4e48c086fbc40b5e9ba0cfec">getGravityAngle</a> ()</td></tr>
+<tr class="memdesc:ga1aa9797e4e48c086fbc40b5e9ba0cfec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the current gravity angle.  <a href="group__API.html#ga1aa9797e4e48c086fbc40b5e9ba0cfec">More...</a><br /></td></tr>
+<tr class="separator:ga1aa9797e4e48c086fbc40b5e9ba0cfec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga9c1128cea2fe045ab6e7b7ffc8fac2b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga9c1128cea2fe045ab6e7b7ffc8fac2b7">getOrientation</a> ()</td></tr>
+<tr class="memdesc:ga9c1128cea2fe045ab6e7b7ffc8fac2b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of orientation.  <a href="group__API.html#ga9c1128cea2fe045ab6e7b7ffc8fac2b7">More...</a><br /></td></tr>
+<tr class="separator:ga9c1128cea2fe045ab6e7b7ffc8fac2b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6c9c2a58dd2265fa4741fa18695c9a23"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga6c9c2a58dd2265fa4741fa18695c9a23">getBoundary</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>)</td></tr>
+<tr class="memdesc:ga6c9c2a58dd2265fa4741fa18695c9a23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of boundaries.  <a href="group__API.html#ga6c9c2a58dd2265fa4741fa18695c9a23">More...</a><br /></td></tr>
+<tr class="separator:ga6c9c2a58dd2265fa4741fa18695c9a23"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c8727ce0cd7f101b9193d8b11997112"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a5c8727ce0cd7f101b9193d8b11997112">setBoundary</a> (int <a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> loc)</td></tr>
+<tr class="separator:a5c8727ce0cd7f101b9193d8b11997112"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga4154b641e54a14f085328c60ecea7f5d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="DEMND_8h.html#a548f626458714ba5ca4a57fc9ff7410d">Vector2Djs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga4154b641e54a14f085328c60ecea7f5d">getWallForce</a> ()</td></tr>
+<tr class="memdesc:ga4154b641e54a14f085328c60ecea7f5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expose the array of wall forces.  <a href="group__API.html#ga4154b641e54a14f085328c60ecea7f5d">More...</a><br /></td></tr>
+<tr class="separator:ga4154b641e54a14f085328c60ecea7f5d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga150f7e14dcd8f4968ab78d8402d5a6c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__API.html#ga150f7e14dcd8f4968ab78d8402d5a6c1">setExternalForce</a> (int id, int duration, <a class="el" href="DEMND_8h.html#ad19ce50bcc83294b78e24da90a5a4441">Vector1Djs</a> force)</td></tr>
+<tr class="memdesc:ga150f7e14dcd8f4968ab78d8402d5a6c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set an additional external force on a particle for a certain duration.  <a href="group__API.html#ga150f7e14dcd8f4968ab78d8402d5a6c1">More...</a><br /></td></tr>
+<tr class="separator:ga150f7e14dcd8f4968ab78d8402d5a6c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a581b0492251da3b75b7d93ff17d13de3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a581b0492251da3b75b7d93ff17d13de3">randomDrop</a> ()</td></tr>
+<tr class="separator:a581b0492251da3b75b7d93ff17d13de3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:ae0765646809d18926387ad69004f194f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classParameters.html">Parameters</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ae0765646809d18926387ad69004f194f">P</a></td></tr>
-<tr class="separator:ae0765646809d18926387ad69004f194f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0bfd8350d84ab9a69ec19742836b3c83"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a0bfd8350d84ab9a69ec19742836b3c83">N</a></td></tr>
-<tr class="separator:a0bfd8350d84ab9a69ec19742836b3c83"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada00ac80b5ad3a4b437dc34626d33e3a"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ada00ac80b5ad3a4b437dc34626d33e3a">X</a></td></tr>
-<tr class="separator:ada00ac80b5ad3a4b437dc34626d33e3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a191c30360dc18bfcb50414f65837e803"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a191c30360dc18bfcb50414f65837e803">V</a></td></tr>
-<tr class="separator:a191c30360dc18bfcb50414f65837e803"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a26d5c37e220b5f586552bc1aa2b44adb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a26d5c37e220b5f586552bc1aa2b44adb">A</a></td></tr>
-<tr class="separator:a26d5c37e220b5f586552bc1aa2b44adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae76c72cd7640bdb5c3e23d1445dcbdf3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ae76c72cd7640bdb5c3e23d1445dcbdf3">Omega</a></td></tr>
-<tr class="separator:ae76c72cd7640bdb5c3e23d1445dcbdf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa3cd19e5b3c33933de66b06d00c084c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#afa3cd19e5b3c33933de66b06d00c084c">F</a></td></tr>
-<tr class="separator:afa3cd19e5b3c33933de66b06d00c084c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a09004b85cc83d2530259200377be3ac7"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a09004b85cc83d2530259200377be3ac7">FOld</a></td></tr>
-<tr class="separator:a09004b85cc83d2530259200377be3ac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a46542e885c635e3ea22a50ef9d36f81a"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a46542e885c635e3ea22a50ef9d36f81a">Torque</a></td></tr>
-<tr class="separator:a46542e885c635e3ea22a50ef9d36f81a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf0d6ade6126c8d8bcc17c16fcc1c32c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#abf0d6ade6126c8d8bcc17c16fcc1c32c">TorqueOld</a></td></tr>
-<tr class="separator:abf0d6ade6126c8d8bcc17c16fcc1c32c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0c8affa1326621a579c5f73a0c09a62d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a0c8affa1326621a579c5f73a0c09a62d">Vmag</a></td></tr>
-<tr class="separator:a0c8affa1326621a579c5f73a0c09a62d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af024b857f483ca4d9111487dae4e7633"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#af024b857f483ca4d9111487dae4e7633">OmegaMag</a></td></tr>
-<tr class="separator:af024b857f483ca4d9111487dae4e7633"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4baeea0b400f3894c7d42791a7f75328"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a4baeea0b400f3894c7d42791a7f75328">Z</a></td></tr>
-<tr class="separator:a4baeea0b400f3894c7d42791a7f75328"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1261b3ec74221189cfd15079182f6246"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a1261b3ec74221189cfd15079182f6246">Fcorr</a></td></tr>
-<tr class="separator:a1261b3ec74221189cfd15079182f6246"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad661e05befbcf21f70fc2dc9594f570b"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ad661e05befbcf21f70fc2dc9594f570b">TorqueCorr</a></td></tr>
-<tr class="separator:ad661e05befbcf21f70fc2dc9594f570b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5fc027c6f24f5b846a0567ca7fc2d19a"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::optional&lt; int &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a5fc027c6f24f5b846a0567ca7fc2d19a">RigidBodyId</a></td></tr>
-<tr class="separator:a5fc027c6f24f5b846a0567ca7fc2d19a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4dc8ed0a8598f6ba5242f05ec207a205"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classSpecificAction.html">SpecificAction</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a4dc8ed0a8598f6ba5242f05ec207a205">ExternalAction</a></td></tr>
-<tr class="separator:a4dc8ed0a8598f6ba5242f05ec207a205"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a486ae99dfeb707ec8b1a29e02b754222"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a486ae99dfeb707ec8b1a29e02b754222">PBCFlags</a></td></tr>
-<tr class="separator:a486ae99dfeb707ec8b1a29e02b754222"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aef49d4beef65281ea392a0e5806d7399"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#aef49d4beef65281ea392a0e5806d7399">WallForce</a></td></tr>
-<tr class="separator:aef49d4beef65281ea392a0e5806d7399"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf0c3c4b447a95d9d03ce4ecb8dde8e6"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#abf0c3c4b447a95d9d03ce4ecb8dde8e6">empty_array</a></td></tr>
-<tr class="separator:abf0c3c4b447a95d9d03ce4ecb8dde8e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47f7361b016f2ff32e4b26741af0616e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a47f7361b016f2ff32e4b26741af0616e">ParticleForce</a></td></tr>
-<tr class="separator:a47f7361b016f2ff32e4b26741af0616e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a97ea76d8dbe30376f60b3308f0bc856f"><td class="memItemLeft" align="right" valign="top">vector&lt; <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a97ea76d8dbe30376f60b3308f0bc856f">Ghost</a></td></tr>
-<tr class="separator:a97ea76d8dbe30376f60b3308f0bc856f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a025db6580b4b23035d281c6ab3179eb8"><td class="memItemLeft" align="right" valign="top">vector&lt; <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a025db6580b4b23035d281c6ab3179eb8">Ghost_dir</a></td></tr>
-<tr class="separator:a025db6580b4b23035d281c6ab3179eb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0cdc83ac25525f2908926f6d2ea54ebe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a0cdc83ac25525f2908926f6d2ea54ebe">Atmp</a></td></tr>
-<tr class="separator:a0cdc83ac25525f2908926f6d2ea54ebe"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af15ce947a00d082b61729632a12a67aa"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#af15ce947a00d082b61729632a12a67aa">numthread</a> =1</td></tr>
-<tr class="separator:af15ce947a00d082b61729632a12a67aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a38838d855fb6de256fc59825e0f72520"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMultiproc.html">Multiproc</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a38838d855fb6de256fc59825e0f72520">MP</a></td></tr>
-<tr class="separator:a38838d855fb6de256fc59825e0f72520"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1866609acd84ffa7f64127921ea40316"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCells.html">Cells</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a1866609acd84ffa7f64127921ea40316">cells</a></td></tr>
-<tr class="separator:a1866609acd84ffa7f64127921ea40316"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a60cf97b3085c09d6055afc85a4e36672"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOctree.html">Octree</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a60cf97b3085c09d6055afc85a4e36672">octree</a></td></tr>
-<tr class="separator:a60cf97b3085c09d6055afc85a4e36672"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8d3c309593a4596780564b62e86cb594"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a8d3c309593a4596780564b62e86cb594">t</a></td></tr>
-<tr class="separator:a8d3c309593a4596780564b62e86cb594"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0ca2a1635b610cde142f9a6c502bd68a"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a0ca2a1635b610cde142f9a6c502bd68a">ti</a></td></tr>
-<tr class="separator:a0ca2a1635b610cde142f9a6c502bd68a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2fe4bca258c4a054990e32ba791d7d00"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a2fe4bca258c4a054990e32ba791d7d00">dt</a></td></tr>
-<tr class="separator:a2fe4bca258c4a054990e32ba791d7d00"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad2d47b656e6452943a83228cf0bdeb31"><td class="memItemLeft" align="right" valign="top">clock_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ad2d47b656e6452943a83228cf0bdeb31">tnow</a></td></tr>
-<tr class="separator:ad2d47b656e6452943a83228cf0bdeb31"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad252c28f3cc90802ef29a3b6db74b29b"><td class="memItemLeft" align="right" valign="top">clock_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ad252c28f3cc90802ef29a3b6db74b29b">tprevious</a></td></tr>
-<tr class="separator:ad252c28f3cc90802ef29a3b6db74b29b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cdfaa55f05c69dc5803186b1f516caa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classParameters.html">Parameters</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a9cdfaa55f05c69dc5803186b1f516caa">P</a></td></tr>
+<tr class="separator:a9cdfaa55f05c69dc5803186b1f516caa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7965c9961561824f09bad9e01d3bebb3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a7965c9961561824f09bad9e01d3bebb3">N</a></td></tr>
+<tr class="separator:a7965c9961561824f09bad9e01d3bebb3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f95c0326ebf48415d1a8cc9fb366370"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a8f95c0326ebf48415d1a8cc9fb366370">X</a></td></tr>
+<tr class="separator:a8f95c0326ebf48415d1a8cc9fb366370"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a505647f27a904abe75624552af02b77c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a505647f27a904abe75624552af02b77c">V</a></td></tr>
+<tr class="separator:a505647f27a904abe75624552af02b77c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af71892aace69d40a2c72583dff1a4062"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#af71892aace69d40a2c72583dff1a4062">A</a></td></tr>
+<tr class="separator:af71892aace69d40a2c72583dff1a4062"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb5952b8a8d13abc2b0eda91c02c0e75"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#aeb5952b8a8d13abc2b0eda91c02c0e75">Omega</a></td></tr>
+<tr class="separator:aeb5952b8a8d13abc2b0eda91c02c0e75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a834b53230cdd738a37f69a1640406e68"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a834b53230cdd738a37f69a1640406e68">F</a></td></tr>
+<tr class="separator:a834b53230cdd738a37f69a1640406e68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e2591b23aeb7661ac63b249e4fd651e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a1e2591b23aeb7661ac63b249e4fd651e">FOld</a></td></tr>
+<tr class="separator:a1e2591b23aeb7661ac63b249e4fd651e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e8a9efdc0fe52a07d0631dfca7a2f28"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a8e8a9efdc0fe52a07d0631dfca7a2f28">Torque</a></td></tr>
+<tr class="separator:a8e8a9efdc0fe52a07d0631dfca7a2f28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec8dab05dd433d307df0846a559d730c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#aec8dab05dd433d307df0846a559d730c">TorqueOld</a></td></tr>
+<tr class="separator:aec8dab05dd433d307df0846a559d730c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af06cdf49b729f7d786c20bade4078fb0"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#af06cdf49b729f7d786c20bade4078fb0">Vmag</a></td></tr>
+<tr class="separator:af06cdf49b729f7d786c20bade4078fb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d9a4196ba2bcbd71231f8dabcc2d417"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a0d9a4196ba2bcbd71231f8dabcc2d417">OmegaMag</a></td></tr>
+<tr class="separator:a0d9a4196ba2bcbd71231f8dabcc2d417"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a287328efc8f7c0f2852a6c5d48d08bf1"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a287328efc8f7c0f2852a6c5d48d08bf1">Z</a></td></tr>
+<tr class="separator:a287328efc8f7c0f2852a6c5d48d08bf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a989bb1e9dd00d76e3f0ef98595cc0eb1"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a989bb1e9dd00d76e3f0ef98595cc0eb1">Fcorr</a></td></tr>
+<tr class="separator:a989bb1e9dd00d76e3f0ef98595cc0eb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20d205208fc04978e2f78bff7bcd4de3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a20d205208fc04978e2f78bff7bcd4de3">TorqueCorr</a></td></tr>
+<tr class="separator:a20d205208fc04978e2f78bff7bcd4de3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a722f5aef223d5ddaf0db094299a966eb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::optional&lt; int &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a722f5aef223d5ddaf0db094299a966eb">RigidBodyId</a></td></tr>
+<tr class="separator:a722f5aef223d5ddaf0db094299a966eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae73d9567eb96a4a2e13cd1be0087f53e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classSpecificAction.html">SpecificAction</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ae73d9567eb96a4a2e13cd1be0087f53e">ExternalAction</a></td></tr>
+<tr class="separator:ae73d9567eb96a4a2e13cd1be0087f53e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad360d0ba0e32b10a90526d45bce6aaea"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ad360d0ba0e32b10a90526d45bce6aaea">PBCFlags</a></td></tr>
+<tr class="separator:ad360d0ba0e32b10a90526d45bce6aaea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11f4f47e689e63931ae3d96d12090223"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a11f4f47e689e63931ae3d96d12090223">WallForce</a></td></tr>
+<tr class="separator:a11f4f47e689e63931ae3d96d12090223"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79699582cea2029afd75e680d19856c2"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a79699582cea2029afd75e680d19856c2">empty_array</a></td></tr>
+<tr class="separator:a79699582cea2029afd75e680d19856c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6cc2bc6aee305d20d0d3df5b934c71a9"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::vector&lt; double &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a6cc2bc6aee305d20d0d3df5b934c71a9">ParticleForce</a></td></tr>
+<tr class="separator:a6cc2bc6aee305d20d0d3df5b934c71a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c0585342634b8663d08698c44fe8c29"><td class="memItemLeft" align="right" valign="top">vector&lt; <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a4c0585342634b8663d08698c44fe8c29">Ghost</a></td></tr>
+<tr class="separator:a4c0585342634b8663d08698c44fe8c29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87de6e45d0c12d3354bd4956754b2df1"><td class="memItemLeft" align="right" valign="top">vector&lt; <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a87de6e45d0c12d3354bd4956754b2df1">Ghost_dir</a></td></tr>
+<tr class="separator:a87de6e45d0c12d3354bd4956754b2df1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d32a726b7f5d8d2805f102cacf81cba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a1d32a726b7f5d8d2805f102cacf81cba">Atmp</a></td></tr>
+<tr class="separator:a1d32a726b7f5d8d2805f102cacf81cba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2e0a5e25800c7e88dbd73a1bb2d8d66"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#ab2e0a5e25800c7e88dbd73a1bb2d8d66">numthread</a> =1</td></tr>
+<tr class="separator:ab2e0a5e25800c7e88dbd73a1bb2d8d66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ab2b274e347240a3bc4c2d413da95c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMultiproc.html">Multiproc</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a8ab2b274e347240a3bc4c2d413da95c1">MP</a></td></tr>
+<tr class="separator:a8ab2b274e347240a3bc4c2d413da95c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5315f509ce9babb56cb10ece14cb84b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCells.html">Cells</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a5315f509ce9babb56cb10ece14cb84b3">cells</a></td></tr>
+<tr class="separator:a5315f509ce9babb56cb10ece14cb84b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41b3a2fff812b98467f2988fdd3e3ed7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOctree.html">Octree</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a41b3a2fff812b98467f2988fdd3e3ed7">octree</a></td></tr>
+<tr class="separator:a41b3a2fff812b98467f2988fdd3e3ed7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2346f9f04a38fc89597fc1a7e0632c80"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a2346f9f04a38fc89597fc1a7e0632c80">t</a></td></tr>
+<tr class="separator:a2346f9f04a38fc89597fc1a7e0632c80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa76ffa674c9d18292b8c8383748db401"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#aa76ffa674c9d18292b8c8383748db401">ti</a></td></tr>
+<tr class="separator:aa76ffa674c9d18292b8c8383748db401"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a475b5f93e0fb3928bb60043d0a12dff5"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#a475b5f93e0fb3928bb60043d0a12dff5">dt</a></td></tr>
+<tr class="separator:a475b5f93e0fb3928bb60043d0a12dff5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeed8567fd79293aa8d88370f134184b3"><td class="memItemLeft" align="right" valign="top">clock_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#aeed8567fd79293aa8d88370f134184b3">tnow</a></td></tr>
+<tr class="separator:aeed8567fd79293aa8d88370f134184b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc4f09a88ebf89b9accb93f3b364444a"><td class="memItemLeft" align="right" valign="top">clock_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimulation.html#acc4f09a88ebf89b9accb93f3b364444a">tprevious</a></td></tr>
+<tr class="separator:acc4f09a88ebf89b9accb93f3b364444a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a85783d8fe6508bc90f4455f69c65ceee"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a85783d8fe6508bc90f4455f69c65ceee">&#9670;&nbsp;</a></span>Simulation()</h2>
+<a id="ab9fc78a226731914f52998f542d6d365"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9fc78a226731914f52998f542d6d365">&#9670;&nbsp;</a></span>Simulation()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::<a class="el" href="classSimulation.html">Simulation</a> </td>
+          <td class="memname"><a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::<a class="el" href="classSimulation.html">Simulation</a> </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>NN</em></td><td>)</td>
@@ -259,19 +259,19 @@ template&lt;int d&gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a4aa574e603c9a9013d4663a51cc53df7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4aa574e603c9a9013d4663a51cc53df7">&#9670;&nbsp;</a></span>init_from_file()</h2>
+<a id="a7054858d96e3ae60e000061e715f136f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7054858d96e3ae60e000061e715f136f">&#9670;&nbsp;</a></span>init_from_file()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::init_from_file </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::init_from_file </td>
           <td>(</td>
           <td class="paramtype">char&#160;</td>
           <td class="paramname"><em>filename</em>[]</td><td>)</td>
@@ -289,19 +289,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="affb992f0227a3a877585b02f39d1c2f1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#affb992f0227a3a877585b02f39d1c2f1">&#9670;&nbsp;</a></span>load_restart()</h2>
+<a id="a945e85f96d1fe15bbd46862daea2394a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a945e85f96d1fe15bbd46862daea2394a">&#9670;&nbsp;</a></span>load_restart()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::load_restart </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::load_restart </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> std::string &amp;&#160;</td>
           <td class="paramname"><em>filename</em></td><td>)</td>
@@ -317,19 +317,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a49c0ea3881c08d52c37992739fd5e71e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a49c0ea3881c08d52c37992739fd5e71e">&#9670;&nbsp;</a></span>randomDrop()</h2>
+<a id="a581b0492251da3b75b7d93ff17d13de3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a581b0492251da3b75b7d93ff17d13de3">&#9670;&nbsp;</a></span>randomDrop()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::randomDrop </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::randomDrop </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -345,19 +345,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="aa7805236cf540735118948c270e64bc5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa7805236cf540735118948c270e64bc5">&#9670;&nbsp;</a></span>save_restart()</h2>
+<a id="a6620548a84e3d87da139d7b9ea3f50ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6620548a84e3d87da139d7b9ea3f50ce">&#9670;&nbsp;</a></span>save_restart()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::save_restart </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::save_restart </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> std::string &amp;&#160;</td>
           <td class="paramname"><em>filename</em></td><td>)</td>
@@ -373,13 +373,13 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a2b6b9a933b490d12420fbf2eaa38a80c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2b6b9a933b490d12420fbf2eaa38a80c">&#9670;&nbsp;</a></span>serialize()</h2>
+<a id="a523b721bac0803804fb33c081dfea4a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a523b721bac0803804fb33c081dfea4a0">&#9670;&nbsp;</a></span>serialize()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <div class="memtemplate">
 template&lt;class Archive &gt; </div>
 <table class="mlabels">
@@ -387,7 +387,7 @@ template&lt;class Archive &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::serialize </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::serialize </td>
           <td>(</td>
           <td class="paramtype">Archive &amp;&#160;</td>
           <td class="paramname"><em>ar</em></td><td>)</td>
@@ -403,19 +403,19 @@ template&lt;class Archive &gt; </div>
 
 </div>
 </div>
-<a id="ae79306d56f91a0c252876be45cbe497c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae79306d56f91a0c252876be45cbe497c">&#9670;&nbsp;</a></span>setBoundary()</h2>
+<a id="a5c8727ce0cd7f101b9193d8b11997112"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c8727ce0cd7f101b9193d8b11997112">&#9670;&nbsp;</a></span>setBoundary()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::setBoundary </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::setBoundary </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
           <td class="paramname"><em>a</em>, </td>
@@ -441,19 +441,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="af2e37424452fc0690285d330c1290805"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af2e37424452fc0690285d330c1290805">&#9670;&nbsp;</a></span>step_forward_all()</h2>
+<a id="a5dc8a1c7447b1daecb684bedd96d7065"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dc8a1c7447b1daecb684bedd96d7065">&#9670;&nbsp;</a></span>step_forward_all()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::step_forward_all </td>
+          <td class="memname">void <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::step_forward_all </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -477,528 +477,528 @@ template&lt;int d&gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a26d5c37e220b5f586552bc1aa2b44adb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a26d5c37e220b5f586552bc1aa2b44adb">&#9670;&nbsp;</a></span>A</h2>
+<a id="af71892aace69d40a2c72583dff1a4062"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af71892aace69d40a2c72583dff1a4062">&#9670;&nbsp;</a></span>A</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::A</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::A</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a0cdc83ac25525f2908926f6d2ea54ebe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0cdc83ac25525f2908926f6d2ea54ebe">&#9670;&nbsp;</a></span>Atmp</h2>
+<a id="a1d32a726b7f5d8d2805f102cacf81cba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d32a726b7f5d8d2805f102cacf81cba">&#9670;&nbsp;</a></span>Atmp</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Atmp</td>
+          <td class="memname"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Atmp</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a1866609acd84ffa7f64127921ea40316"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1866609acd84ffa7f64127921ea40316">&#9670;&nbsp;</a></span>cells</h2>
+<a id="a5315f509ce9babb56cb10ece14cb84b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5315f509ce9babb56cb10ece14cb84b3">&#9670;&nbsp;</a></span>cells</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classCells.html">Cells</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::cells</td>
+          <td class="memname"><a class="el" href="classCells.html">Cells</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>,inertiatensor&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::cells</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a2fe4bca258c4a054990e32ba791d7d00"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2fe4bca258c4a054990e32ba791d7d00">&#9670;&nbsp;</a></span>dt</h2>
+<a id="a475b5f93e0fb3928bb60043d0a12dff5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a475b5f93e0fb3928bb60043d0a12dff5">&#9670;&nbsp;</a></span>dt</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::dt</td>
+          <td class="memname">double <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::dt</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="abf0c3c4b447a95d9d03ce4ecb8dde8e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf0c3c4b447a95d9d03ce4ecb8dde8e6">&#9670;&nbsp;</a></span>empty_array</h2>
+<a id="a79699582cea2029afd75e680d19856c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79699582cea2029afd75e680d19856c2">&#9670;&nbsp;</a></span>empty_array</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;std::vector&lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::empty_array</td>
+          <td class="memname">std::vector&lt;std::vector&lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::empty_array</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a4dc8ed0a8598f6ba5242f05ec207a205"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4dc8ed0a8598f6ba5242f05ec207a205">&#9670;&nbsp;</a></span>ExternalAction</h2>
+<a id="ae73d9567eb96a4a2e13cd1be0087f53e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae73d9567eb96a4a2e13cd1be0087f53e">&#9670;&nbsp;</a></span>ExternalAction</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="classSpecificAction.html">SpecificAction</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::ExternalAction</td>
+          <td class="memname">std::vector&lt;<a class="el" href="classSpecificAction.html">SpecificAction</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::ExternalAction</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="afa3cd19e5b3c33933de66b06d00c084c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afa3cd19e5b3c33933de66b06d00c084c">&#9670;&nbsp;</a></span>F</h2>
+<a id="a834b53230cdd738a37f69a1640406e68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a834b53230cdd738a37f69a1640406e68">&#9670;&nbsp;</a></span>F</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::F</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::F</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a1261b3ec74221189cfd15079182f6246"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1261b3ec74221189cfd15079182f6246">&#9670;&nbsp;</a></span>Fcorr</h2>
+<a id="a989bb1e9dd00d76e3f0ef98595cc0eb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a989bb1e9dd00d76e3f0ef98595cc0eb1">&#9670;&nbsp;</a></span>Fcorr</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Fcorr</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Fcorr</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a09004b85cc83d2530259200377be3ac7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09004b85cc83d2530259200377be3ac7">&#9670;&nbsp;</a></span>FOld</h2>
+<a id="a1e2591b23aeb7661ac63b249e4fd651e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e2591b23aeb7661ac63b249e4fd651e">&#9670;&nbsp;</a></span>FOld</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::FOld</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::FOld</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a97ea76d8dbe30376f60b3308f0bc856f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97ea76d8dbe30376f60b3308f0bc856f">&#9670;&nbsp;</a></span>Ghost</h2>
+<a id="a4c0585342634b8663d08698c44fe8c29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c0585342634b8663d08698c44fe8c29">&#9670;&nbsp;</a></span>Ghost</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;<a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Ghost</td>
+          <td class="memname">vector&lt;<a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Ghost</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a025db6580b4b23035d281c6ab3179eb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a025db6580b4b23035d281c6ab3179eb8">&#9670;&nbsp;</a></span>Ghost_dir</h2>
+<a id="a87de6e45d0c12d3354bd4956754b2df1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87de6e45d0c12d3354bd4956754b2df1">&#9670;&nbsp;</a></span>Ghost_dir</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;<a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Ghost_dir</td>
+          <td class="memname">vector&lt;<a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Ghost_dir</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a38838d855fb6de256fc59825e0f72520"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a38838d855fb6de256fc59825e0f72520">&#9670;&nbsp;</a></span>MP</h2>
+<a id="a8ab2b274e347240a3bc4c2d413da95c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ab2b274e347240a3bc4c2d413da95c1">&#9670;&nbsp;</a></span>MP</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classMultiproc.html">Multiproc</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::MP</td>
+          <td class="memname"><a class="el" href="classMultiproc.html">Multiproc</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>,inertiatensor&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::MP</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a0bfd8350d84ab9a69ec19742836b3c83"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0bfd8350d84ab9a69ec19742836b3c83">&#9670;&nbsp;</a></span>N</h2>
+<a id="a7965c9961561824f09bad9e01d3bebb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7965c9961561824f09bad9e01d3bebb3">&#9670;&nbsp;</a></span>N</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">int <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::N</td>
+          <td class="memname">int <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::N</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="af15ce947a00d082b61729632a12a67aa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af15ce947a00d082b61729632a12a67aa">&#9670;&nbsp;</a></span>numthread</h2>
+<a id="ab2e0a5e25800c7e88dbd73a1bb2d8d66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2e0a5e25800c7e88dbd73a1bb2d8d66">&#9670;&nbsp;</a></span>numthread</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">int <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::numthread =1</td>
+          <td class="memname">int <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::numthread =1</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a60cf97b3085c09d6055afc85a4e36672"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a60cf97b3085c09d6055afc85a4e36672">&#9670;&nbsp;</a></span>octree</h2>
+<a id="a41b3a2fff812b98467f2988fdd3e3ed7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41b3a2fff812b98467f2988fdd3e3ed7">&#9670;&nbsp;</a></span>octree</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classOctree.html">Octree</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::octree</td>
+          <td class="memname"><a class="el" href="classOctree.html">Octree</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>,inertiatensor&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::octree</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ae76c72cd7640bdb5c3e23d1445dcbdf3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae76c72cd7640bdb5c3e23d1445dcbdf3">&#9670;&nbsp;</a></span>Omega</h2>
+<a id="aeb5952b8a8d13abc2b0eda91c02c0e75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb5952b8a8d13abc2b0eda91c02c0e75">&#9670;&nbsp;</a></span>Omega</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Omega</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Omega</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="af024b857f483ca4d9111487dae4e7633"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af024b857f483ca4d9111487dae4e7633">&#9670;&nbsp;</a></span>OmegaMag</h2>
+<a id="a0d9a4196ba2bcbd71231f8dabcc2d417"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d9a4196ba2bcbd71231f8dabcc2d417">&#9670;&nbsp;</a></span>OmegaMag</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; double &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::OmegaMag</td>
+          <td class="memname">std::vector&lt; double &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::OmegaMag</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ae0765646809d18926387ad69004f194f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0765646809d18926387ad69004f194f">&#9670;&nbsp;</a></span>P</h2>
+<a id="a9cdfaa55f05c69dc5803186b1f516caa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cdfaa55f05c69dc5803186b1f516caa">&#9670;&nbsp;</a></span>P</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classParameters.html">Parameters</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::P</td>
+          <td class="memname"><a class="el" href="classParameters.html">Parameters</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::P</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a47f7361b016f2ff32e4b26741af0616e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a47f7361b016f2ff32e4b26741af0616e">&#9670;&nbsp;</a></span>ParticleForce</h2>
+<a id="a6cc2bc6aee305d20d0d3df5b934c71a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cc2bc6aee305d20d0d3df5b934c71a9">&#9670;&nbsp;</a></span>ParticleForce</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::ParticleForce</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::ParticleForce</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a486ae99dfeb707ec8b1a29e02b754222"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a486ae99dfeb707ec8b1a29e02b754222">&#9670;&nbsp;</a></span>PBCFlags</h2>
+<a id="ad360d0ba0e32b10a90526d45bce6aaea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad360d0ba0e32b10a90526d45bce6aaea">&#9670;&nbsp;</a></span>PBCFlags</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::PBCFlags</td>
+          <td class="memname">std::vector&lt;<a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a>&gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::PBCFlags</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a5fc027c6f24f5b846a0567ca7fc2d19a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5fc027c6f24f5b846a0567ca7fc2d19a">&#9670;&nbsp;</a></span>RigidBodyId</h2>
+<a id="a722f5aef223d5ddaf0db094299a966eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a722f5aef223d5ddaf0db094299a966eb">&#9670;&nbsp;</a></span>RigidBodyId</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::optional&lt;int&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::RigidBodyId</td>
+          <td class="memname">std::vector&lt; std::optional&lt;int&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::RigidBodyId</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a8d3c309593a4596780564b62e86cb594"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d3c309593a4596780564b62e86cb594">&#9670;&nbsp;</a></span>t</h2>
+<a id="a2346f9f04a38fc89597fc1a7e0632c80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2346f9f04a38fc89597fc1a7e0632c80">&#9670;&nbsp;</a></span>t</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::t</td>
+          <td class="memname">double <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::t</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a0ca2a1635b610cde142f9a6c502bd68a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0ca2a1635b610cde142f9a6c502bd68a">&#9670;&nbsp;</a></span>ti</h2>
+<a id="aa76ffa674c9d18292b8c8383748db401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa76ffa674c9d18292b8c8383748db401">&#9670;&nbsp;</a></span>ti</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">int <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::ti</td>
+          <td class="memname">int <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::ti</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ad2d47b656e6452943a83228cf0bdeb31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad2d47b656e6452943a83228cf0bdeb31">&#9670;&nbsp;</a></span>tnow</h2>
+<a id="aeed8567fd79293aa8d88370f134184b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeed8567fd79293aa8d88370f134184b3">&#9670;&nbsp;</a></span>tnow</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">clock_t <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tnow</td>
+          <td class="memname">clock_t <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tnow</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a46542e885c635e3ea22a50ef9d36f81a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a46542e885c635e3ea22a50ef9d36f81a">&#9670;&nbsp;</a></span>Torque</h2>
+<a id="a8e8a9efdc0fe52a07d0631dfca7a2f28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e8a9efdc0fe52a07d0631dfca7a2f28">&#9670;&nbsp;</a></span>Torque</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Torque</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Torque</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ad661e05befbcf21f70fc2dc9594f570b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad661e05befbcf21f70fc2dc9594f570b">&#9670;&nbsp;</a></span>TorqueCorr</h2>
+<a id="a20d205208fc04978e2f78bff7bcd4de3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20d205208fc04978e2f78bff7bcd4de3">&#9670;&nbsp;</a></span>TorqueCorr</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::TorqueCorr</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::TorqueCorr</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="abf0d6ade6126c8d8bcc17c16fcc1c32c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf0d6ade6126c8d8bcc17c16fcc1c32c">&#9670;&nbsp;</a></span>TorqueOld</h2>
+<a id="aec8dab05dd433d307df0846a559d730c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec8dab05dd433d307df0846a559d730c">&#9670;&nbsp;</a></span>TorqueOld</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::TorqueOld</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::TorqueOld</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ad252c28f3cc90802ef29a3b6db74b29b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad252c28f3cc90802ef29a3b6db74b29b">&#9670;&nbsp;</a></span>tprevious</h2>
+<a id="acc4f09a88ebf89b9accb93f3b364444a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc4f09a88ebf89b9accb93f3b364444a">&#9670;&nbsp;</a></span>tprevious</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">clock_t <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tprevious</td>
+          <td class="memname">clock_t <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tprevious</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a191c30360dc18bfcb50414f65837e803"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a191c30360dc18bfcb50414f65837e803">&#9670;&nbsp;</a></span>V</h2>
+<a id="a505647f27a904abe75624552af02b77c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a505647f27a904abe75624552af02b77c">&#9670;&nbsp;</a></span>V</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::V</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::V</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a0c8affa1326621a579c5f73a0c09a62d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c8affa1326621a579c5f73a0c09a62d">&#9670;&nbsp;</a></span>Vmag</h2>
+<a id="af06cdf49b729f7d786c20bade4078fb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af06cdf49b729f7d786c20bade4078fb0">&#9670;&nbsp;</a></span>Vmag</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; double &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Vmag</td>
+          <td class="memname">std::vector&lt; double &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Vmag</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="aef49d4beef65281ea392a0e5806d7399"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aef49d4beef65281ea392a0e5806d7399">&#9670;&nbsp;</a></span>WallForce</h2>
+<a id="a11f4f47e689e63931ae3d96d12090223"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11f4f47e689e63931ae3d96d12090223">&#9670;&nbsp;</a></span>WallForce</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::WallForce</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::WallForce</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ada00ac80b5ad3a4b437dc34626d33e3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada00ac80b5ad3a4b437dc34626d33e3a">&#9670;&nbsp;</a></span>X</h2>
+<a id="a8f95c0326ebf48415d1a8cc9fb366370"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f95c0326ebf48415d1a8cc9fb366370">&#9670;&nbsp;</a></span>X</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::X</td>
+          <td class="memname">std::vector&lt; std::vector &lt;double&gt; &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::X</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a4baeea0b400f3894c7d42791a7f75328"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4baeea0b400f3894c7d42791a7f75328">&#9670;&nbsp;</a></span>Z</h2>
+<a id="a287328efc8f7c0f2852a6c5d48d08bf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a287328efc8f7c0f2852a6c5d48d08bf1">&#9670;&nbsp;</a></span>Z</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt; double &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Z</td>
+          <td class="memname">std::vector&lt; double &gt; <a class="el" href="classSimulation.html">Simulation</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Z</td>
         </tr>
       </table>
 </div><div class="memdoc">

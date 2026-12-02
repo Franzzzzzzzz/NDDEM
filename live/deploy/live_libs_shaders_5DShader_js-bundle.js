@@ -7,7 +7,7 @@
  * or disable the default devtool with "devtool: false".
  * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
  */
-(self["webpackChunknddem"] = self["webpackChunknddem"] || []).push([["live_libs_shaders_5DShader_js"],{
+(Array.isArray(self["webpackChunknddem"]) ? self["webpackChunknddem"] : (self["webpackChunknddem"] = [])).push([["live_libs_shaders_5DShader_js"],{
 
 /***/ "./live/libs/shaders/5DShader.js"
 /*!***************************************!*\

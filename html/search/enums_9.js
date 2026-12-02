@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['lexeme_5ft_30925',['lexeme_t',['../pugixml_8cpp.html#a1fdd6d0a63acbba1491ab331ddce4ac9',1,'pugixml.cpp']]]
+  ['operator_9209',['Operator',['../classinternal_1_1GenericRegex.html#acd9c0338546415c6d6dabdb76f8be673',1,'internal::GenericRegex']]],
+  ['orientationstrategy_9210',['OrientationStrategy',['../group__DEM.html#gaef1443ea6dea6b6ae10aeacb9b9c21c1',1,'Parameters.h']]]
 ];

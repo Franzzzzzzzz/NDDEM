@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>NDDEM: Contacts&lt; d &gt; Class Template Reference</title>
+<title>NDDEM: Contacts&lt; d, inertiatensor &gt; Class Template Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -67,7 +67,7 @@ $(function() {
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classContacts-members.html">List of all members</a>  </div>
   <div class="headertitle">
-<div class="title">Contacts&lt; d &gt; Class Template Reference<div class="ingroups"><a class="el" href="group__DEM.html">Discrete Element Simulations</a></div></div>  </div>
+<div class="title">Contacts&lt; d, inertiatensor &gt; Class Template Reference<div class="ingroups"><a class="el" href="group__DEM.html">Discrete Element Simulations</a></div></div>  </div>
 </div><!--header-->
 <div class="contents">
 
@@ -78,110 +78,110 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ga881bc68d6e256d6539a4959f07dfcd6e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga881bc68d6e256d6539a4959f07dfcd6e">Contacts</a> (<a class="el" href="classParameters.html">Parameters</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;PP)</td></tr>
-<tr class="separator:ga881bc68d6e256d6539a4959f07dfcd6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga39feb4da43311f97c104f2c798bca233"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga39feb4da43311f97c104f2c798bca233">particle_particle</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
-<tr class="memdesc:ga39feb4da43311f97c104f2c798bca233"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between 2 particles.  <a href="group__DEM.html#ga39feb4da43311f97c104f2c798bca233">More...</a><br /></td></tr>
-<tr class="separator:ga39feb4da43311f97c104f2c798bca233"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac63743cf778b36c09f172ec8f1130fe3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#gac63743cf778b36c09f172ec8f1130fe3">particle_wall</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;<a class="el" href="classContacts.html#ac1a086e64dbb4057ce6a2c455f0dbc18">cn</a>, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>)</td></tr>
-<tr class="memdesc:gac63743cf778b36c09f172ec8f1130fe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between a particle and a wall.  <a href="group__DEM.html#gac63743cf778b36c09f172ec8f1130fe3">More...</a><br /></td></tr>
-<tr class="separator:gac63743cf778b36c09f172ec8f1130fe3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga5b2f157533a646027c5b6027bf522af2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga5b2f157533a646027c5b6027bf522af2">particle_movingwall</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;<a class="el" href="classContacts.html#ac1a086e64dbb4057ce6a2c455f0dbc18">cn</a>, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>)</td></tr>
-<tr class="memdesc:ga5b2f157533a646027c5b6027bf522af2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between a particle and a moving wall. Vj is the velocity of the wall at the contact point.  <a href="group__DEM.html#ga5b2f157533a646027c5b6027bf522af2">More...</a><br /></td></tr>
-<tr class="separator:ga5b2f157533a646027c5b6027bf522af2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga576af8fc6304221f79cd88339097208e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga576af8fc6304221f79cd88339097208e">particle_mesh</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="classcpm.html">cpm</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>)</td></tr>
-<tr class="memdesc:ga576af8fc6304221f79cd88339097208e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between particle and mesh.  <a href="group__DEM.html#ga576af8fc6304221f79cd88339097208e">More...</a><br /></td></tr>
-<tr class="separator:ga576af8fc6304221f79cd88339097208e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0ffdc0be19c37250a0d98f1c47680883"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a0ffdc0be19c37250a0d98f1c47680883">particle_ghost_regular</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
-<tr class="memdesc:a0ffdc0be19c37250a0d98f1c47680883"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the particle to regular (non Lees-Edward) ghost contact.  <a href="classContacts.html#a0ffdc0be19c37250a0d98f1c47680883">More...</a><br /></td></tr>
-<tr class="separator:a0ffdc0be19c37250a0d98f1c47680883"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac5266ad79c4953821a5ef2bd034c24d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ac5266ad79c4953821a5ef2bd034c24d7">particle_ghost_LE</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
-<tr class="memdesc:ac5266ad79c4953821a5ef2bd034c24d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the particle to (potentially) Lees-Edward ghost contact.  <a href="classContacts.html#ac5266ad79c4953821a5ef2bd034c24d7">More...</a><br /></td></tr>
-<tr class="separator:ac5266ad79c4953821a5ef2bd034c24d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af33bca30e711f980ca929149947d3ad5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#af33bca30e711f980ca929149947d3ad5">particle_ghost_LE_cells</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
-<tr class="memdesc:af33bca30e711f980ca929149947d3ad5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the particle to (potentially) Lees-Edward ghost contact for the cell contact finding (slightly different handling of pbc.  <a href="classContacts.html#af33bca30e711f980ca929149947d3ad5">More...</a><br /></td></tr>
-<tr class="separator:af33bca30e711f980ca929149947d3ad5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaf0f12073fe14930761d3e98f363978b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aaf0f12073fe14930761d3e98f363978b">compute_normalpbcloc</a> (<a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;loc, int startn, <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> gh, <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> ghd)</td></tr>
-<tr class="memdesc:aaf0f12073fe14930761d3e98f363978b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move ghosts through the regular periodic boundary conditions (non Lees-Edward).  <a href="classContacts.html#aaf0f12073fe14930761d3e98f363978b">More...</a><br /></td></tr>
-<tr class="separator:aaf0f12073fe14930761d3e98f363978b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga51a2125cb562eda9f55c0e124374deea"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga51a2125cb562eda9f55c0e124374deea">Contacts</a> (<a class="el" href="classParameters.html">Parameters</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;PP)</td></tr>
+<tr class="separator:ga51a2125cb562eda9f55c0e124374deea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga77c9d93f5479dfb331ccc69876a6202e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga77c9d93f5479dfb331ccc69876a6202e">particle_particle</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
+<tr class="memdesc:ga77c9d93f5479dfb331ccc69876a6202e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between 2 particles.  <a href="group__DEM.html#ga77c9d93f5479dfb331ccc69876a6202e">More...</a><br /></td></tr>
+<tr class="separator:ga77c9d93f5479dfb331ccc69876a6202e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga6f6dc436824d229e3fdea28d24e4f00c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#ga6f6dc436824d229e3fdea28d24e4f00c">particle_wall</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;<a class="el" href="classContacts.html#a71b11be970712d684bb0503a593182c6">cn</a>, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>)</td></tr>
+<tr class="memdesc:ga6f6dc436824d229e3fdea28d24e4f00c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between a particle and a wall.  <a href="group__DEM.html#ga6f6dc436824d229e3fdea28d24e4f00c">More...</a><br /></td></tr>
+<tr class="separator:ga6f6dc436824d229e3fdea28d24e4f00c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaa9b31ba876a20d7f83a985b8be63e5a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#gaa9b31ba876a20d7f83a985b8be63e5a0">particle_movingwall</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;<a class="el" href="classContacts.html#a71b11be970712d684bb0503a593182c6">cn</a>, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>)</td></tr>
+<tr class="memdesc:gaa9b31ba876a20d7f83a985b8be63e5a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between a particle and a moving wall. Vj is the velocity of the wall at the contact point.  <a href="group__DEM.html#gaa9b31ba876a20d7f83a985b8be63e5a0">More...</a><br /></td></tr>
+<tr class="separator:gaa9b31ba876a20d7f83a985b8be63e5a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gaec7da2cdecbc98a2629ea433d0b688e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DEM.html#gaec7da2cdecbc98a2629ea433d0b688e6">particle_mesh</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="classcpm.html">cpm</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>)</td></tr>
+<tr class="memdesc:gaec7da2cdecbc98a2629ea433d0b688e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force &amp; torque between particle and mesh.  <a href="group__DEM.html#gaec7da2cdecbc98a2629ea433d0b688e6">More...</a><br /></td></tr>
+<tr class="separator:gaec7da2cdecbc98a2629ea433d0b688e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a921548aa9a1a6088d8ff1863ee911bd2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a921548aa9a1a6088d8ff1863ee911bd2">particle_ghost_regular</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
+<tr class="memdesc:a921548aa9a1a6088d8ff1863ee911bd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the particle to regular (non Lees-Edward) ghost contact.  <a href="classContacts.html#a921548aa9a1a6088d8ff1863ee911bd2">More...</a><br /></td></tr>
+<tr class="separator:a921548aa9a1a6088d8ff1863ee911bd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39064a100f7e043ea0c49f037ff62afa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a39064a100f7e043ea0c49f037ff62afa">particle_ghost_LE</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
+<tr class="memdesc:a39064a100f7e043ea0c49f037ff62afa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the particle to (potentially) Lees-Edward ghost contact.  <a href="classContacts.html#a39064a100f7e043ea0c49f037ff62afa">More...</a><br /></td></tr>
+<tr class="separator:a39064a100f7e043ea0c49f037ff62afa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a978def0318ce85a3f7fdb2555d0092ce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a978def0318ce85a3f7fdb2555d0092ce">particle_ghost_LE_cells</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
+<tr class="memdesc:a978def0318ce85a3f7fdb2555d0092ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the particle to (potentially) Lees-Edward ghost contact for the cell contact finding (slightly different handling of pbc.  <a href="classContacts.html#a978def0318ce85a3f7fdb2555d0092ce">More...</a><br /></td></tr>
+<tr class="separator:a978def0318ce85a3f7fdb2555d0092ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7143b412d8915d9b4fd0f4ee39c691f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aa7143b412d8915d9b4fd0f4ee39c691f">compute_normalpbcloc</a> (<a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;loc, int startn, <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> gh, <a class="el" href="stdint_8h.html#a435d1572bf3f880d55459d9805097f62">uint32_t</a> ghd)</td></tr>
+<tr class="memdesc:aa7143b412d8915d9b4fd0f4ee39c691f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move ghosts through the regular periodic boundary conditions (non Lees-Edward).  <a href="classContacts.html#aa7143b412d8915d9b4fd0f4ee39c691f">More...</a><br /></td></tr>
+<tr class="separator:aa7143b412d8915d9b4fd0f4ee39c691f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a6bf52ab3e2b70a407fc8dd6353f76a13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classParameters.html">Parameters</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a6bf52ab3e2b70a407fc8dd6353f76a13">P</a></td></tr>
-<tr class="memdesc:a6bf52ab3e2b70a407fc8dd6353f76a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the <a class="el" href="classParameters.html" title="Generic class to handle the simulation set up.">Parameters</a> structure.  <a href="classContacts.html#a6bf52ab3e2b70a407fc8dd6353f76a13">More...</a><br /></td></tr>
-<tr class="separator:a6bf52ab3e2b70a407fc8dd6353f76a13"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae1ce99fb74d0f47ad29652e7b858d996"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ae1ce99fb74d0f47ad29652e7b858d996">Torquei</a></td></tr>
-<tr class="memdesc:ae1ce99fb74d0f47ad29652e7b858d996"><td class="mdescLeft">&#160;</td><td class="mdescRight">Torque on particle i.  <a href="classContacts.html#ae1ce99fb74d0f47ad29652e7b858d996">More...</a><br /></td></tr>
-<tr class="separator:ae1ce99fb74d0f47ad29652e7b858d996"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9db6ec0ec643de378f972431068a9584"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a9db6ec0ec643de378f972431068a9584">Torquej</a></td></tr>
-<tr class="memdesc:a9db6ec0ec643de378f972431068a9584"><td class="mdescLeft">&#160;</td><td class="mdescRight">Torque on particle j.  <a href="classContacts.html#a9db6ec0ec643de378f972431068a9584">More...</a><br /></td></tr>
-<tr class="separator:a9db6ec0ec643de378f972431068a9584"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a34cb903083c19bede3521d10ae779fa6"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a34cb903083c19bede3521d10ae779fa6">vrel</a></td></tr>
-<tr class="memdesc:a34cb903083c19bede3521d10ae779fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Relative velocity.  <a href="classContacts.html#a34cb903083c19bede3521d10ae779fa6">More...</a><br /></td></tr>
-<tr class="separator:a34cb903083c19bede3521d10ae779fa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a366b8a359b3e20833d9d1c372fb276df"><td class="memItemLeft" align="right" valign="top">void(Contacts::*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a366b8a359b3e20833d9d1c372fb276df">particle_ghost</a> )(<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
-<tr class="memdesc:a366b8a359b3e20833d9d1c372fb276df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function pointer to the function to calculate the ghost-to-particle contact forces.  <a href="classContacts.html#a366b8a359b3e20833d9d1c372fb276df">More...</a><br /></td></tr>
-<tr class="separator:a366b8a359b3e20833d9d1c372fb276df"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:add6bfe7fec27e425132a96bd4a49b468"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAction.html">Action</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#add6bfe7fec27e425132a96bd4a49b468">Act</a></td></tr>
-<tr class="memdesc:add6bfe7fec27e425132a96bd4a49b468"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resulting <a class="el" href="classAction.html" title="Handle force and torque contact information.">Action</a>.  <a href="classContacts.html#add6bfe7fec27e425132a96bd4a49b468">More...</a><br /></td></tr>
-<tr class="separator:add6bfe7fec27e425132a96bd4a49b468"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa0f93cc0d3f2c3967a8f00e7ab5e673"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classParameters.html">Parameters</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aaa0f93cc0d3f2c3967a8f00e7ab5e673">P</a></td></tr>
+<tr class="memdesc:aaa0f93cc0d3f2c3967a8f00e7ab5e673"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the <a class="el" href="classParameters.html" title="Generic class to handle the simulation set up.">Parameters</a> structure.  <a href="classContacts.html#aaa0f93cc0d3f2c3967a8f00e7ab5e673">More...</a><br /></td></tr>
+<tr class="separator:aaa0f93cc0d3f2c3967a8f00e7ab5e673"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff6395436b53d186f8ee6673b398f57d"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aff6395436b53d186f8ee6673b398f57d">Torquei</a></td></tr>
+<tr class="memdesc:aff6395436b53d186f8ee6673b398f57d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Torque on particle i.  <a href="classContacts.html#aff6395436b53d186f8ee6673b398f57d">More...</a><br /></td></tr>
+<tr class="separator:aff6395436b53d186f8ee6673b398f57d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a827069f346e6fcb8b6c2af547151d3"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a9a827069f346e6fcb8b6c2af547151d3">Torquej</a></td></tr>
+<tr class="memdesc:a9a827069f346e6fcb8b6c2af547151d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Torque on particle j.  <a href="classContacts.html#a9a827069f346e6fcb8b6c2af547151d3">More...</a><br /></td></tr>
+<tr class="separator:a9a827069f346e6fcb8b6c2af547151d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d818ea5ed7811695bc910fc6a464abf"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a4d818ea5ed7811695bc910fc6a464abf">vrel</a></td></tr>
+<tr class="memdesc:a4d818ea5ed7811695bc910fc6a464abf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Relative velocity.  <a href="classContacts.html#a4d818ea5ed7811695bc910fc6a464abf">More...</a><br /></td></tr>
+<tr class="separator:a4d818ea5ed7811695bc910fc6a464abf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a94ab7e3f468b7d99e5227a2dc36cb7"><td class="memItemLeft" align="right" valign="top">void(Contacts::*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a6a94ab7e3f468b7d99e5227a2dc36cb7">particle_ghost</a> )(<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td></tr>
+<tr class="memdesc:a6a94ab7e3f468b7d99e5227a2dc36cb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function pointer to the function to calculate the ghost-to-particle contact forces.  <a href="classContacts.html#a6a94ab7e3f468b7d99e5227a2dc36cb7">More...</a><br /></td></tr>
+<tr class="separator:a6a94ab7e3f468b7d99e5227a2dc36cb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b59e25237032959fa60a54aa7773310"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAction.html">Action</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a7b59e25237032959fa60a54aa7773310">Act</a></td></tr>
+<tr class="memdesc:a7b59e25237032959fa60a54aa7773310"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resulting <a class="el" href="classAction.html" title="Handle force and torque contact information.">Action</a>.  <a href="classContacts.html#a7b59e25237032959fa60a54aa7773310">More...</a><br /></td></tr>
+<tr class="separator:a7b59e25237032959fa60a54aa7773310"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:aae35309f95ae09c8135e99bbee3a312f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aae35309f95ae09c8135e99bbee3a312f">contactlength</a></td></tr>
-<tr class="separator:aae35309f95ae09c8135e99bbee3a312f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7011a9f13542902d5d7581e3bcab7f30"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a7011a9f13542902d5d7581e3bcab7f30">ovlp</a></td></tr>
-<tr class="separator:a7011a9f13542902d5d7581e3bcab7f30"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa14159c50a53e9d6354023bc7eb0d6c6"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aa14159c50a53e9d6354023bc7eb0d6c6">dotvrelcn</a></td></tr>
-<tr class="separator:aa14159c50a53e9d6354023bc7eb0d6c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a92090f0de60af008c86f695711cb377b"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a92090f0de60af008c86f695711cb377b">Coulomb</a></td></tr>
-<tr class="separator:a92090f0de60af008c86f695711cb377b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a972fa0700814fed8d6749bf0c2be3534"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a972fa0700814fed8d6749bf0c2be3534">tsprn</a></td></tr>
-<tr class="separator:a972fa0700814fed8d6749bf0c2be3534"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad4d00cb9475dde5f0f49c9cbdfeb99d9"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ad4d00cb9475dde5f0f49c9cbdfeb99d9">tsprcn</a></td></tr>
-<tr class="separator:ad4d00cb9475dde5f0f49c9cbdfeb99d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac1a086e64dbb4057ce6a2c455f0dbc18"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ac1a086e64dbb4057ce6a2c455f0dbc18">cn</a></td></tr>
-<tr class="separator:ac1a086e64dbb4057ce6a2c455f0dbc18"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a66fbb1c2ce554c026d5c71c35eeb2fb9"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a66fbb1c2ce554c026d5c71c35eeb2fb9">rri</a></td></tr>
-<tr class="separator:a66fbb1c2ce554c026d5c71c35eeb2fb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae9235175d59409e70071be272cc07da2"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ae9235175d59409e70071be272cc07da2">rrj</a></td></tr>
-<tr class="separator:ae9235175d59409e70071be272cc07da2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a209af4c3a202bb19df713c1d698cc0b7"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a209af4c3a202bb19df713c1d698cc0b7">vn</a></td></tr>
-<tr class="separator:a209af4c3a202bb19df713c1d698cc0b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5df19112b59443e91cc6833b1d63ef40"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a5df19112b59443e91cc6833b1d63ef40">vt</a></td></tr>
-<tr class="separator:a5df19112b59443e91cc6833b1d63ef40"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac51d04285b1b86f9ce3410548bc123f1"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ac51d04285b1b86f9ce3410548bc123f1">Fn</a></td></tr>
-<tr class="separator:ac51d04285b1b86f9ce3410548bc123f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3ec1269099ddf7ba0111249c142eb300"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a3ec1269099ddf7ba0111249c142eb300">Ft</a></td></tr>
-<tr class="separator:a3ec1269099ddf7ba0111249c142eb300"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab15a0215aede027e9bdbe9e301e0ef4a"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ab15a0215aede027e9bdbe9e301e0ef4a">tvec</a></td></tr>
-<tr class="separator:ab15a0215aede027e9bdbe9e301e0ef4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5e6ee20e7b3031a79e94ec378b9b2e61"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a5e6ee20e7b3031a79e94ec378b9b2e61">Ftc</a></td></tr>
-<tr class="separator:a5e6ee20e7b3031a79e94ec378b9b2e61"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3346117c33b0dc6ea20198bb161f2ebc"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a3346117c33b0dc6ea20198bb161f2ebc">tspr</a></td></tr>
-<tr class="separator:a3346117c33b0dc6ea20198bb161f2ebc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a09da9d98265bbd48fdea540c59ca4806"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a09da9d98265bbd48fdea540c59ca4806">tsprc</a></td></tr>
-<tr class="separator:a09da9d98265bbd48fdea540c59ca4806"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f0fe081770cb826f91156fff417e601"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a3f0fe081770cb826f91156fff417e601">contactlength</a></td></tr>
+<tr class="separator:a3f0fe081770cb826f91156fff417e601"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58f5302a12730617cf8d63ee318a20aa"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a58f5302a12730617cf8d63ee318a20aa">ovlp</a></td></tr>
+<tr class="separator:a58f5302a12730617cf8d63ee318a20aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e3f0a05ab452a1bcb1cf9a584c8c10e"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a8e3f0a05ab452a1bcb1cf9a584c8c10e">dotvrelcn</a></td></tr>
+<tr class="separator:a8e3f0a05ab452a1bcb1cf9a584c8c10e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a434e43c1d9bd97a1eb08520590981ea2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a434e43c1d9bd97a1eb08520590981ea2">Coulomb</a></td></tr>
+<tr class="separator:a434e43c1d9bd97a1eb08520590981ea2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac63d7f846ba4fecdebb2520b2d16ecb2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#ac63d7f846ba4fecdebb2520b2d16ecb2">tsprn</a></td></tr>
+<tr class="separator:ac63d7f846ba4fecdebb2520b2d16ecb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84043885b2d054561e1a36b3f9134668"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a84043885b2d054561e1a36b3f9134668">tsprcn</a></td></tr>
+<tr class="separator:a84043885b2d054561e1a36b3f9134668"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71b11be970712d684bb0503a593182c6"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a71b11be970712d684bb0503a593182c6">cn</a></td></tr>
+<tr class="separator:a71b11be970712d684bb0503a593182c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb0e21cc0fb32268557a691489ee40ae"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aeb0e21cc0fb32268557a691489ee40ae">rri</a></td></tr>
+<tr class="separator:aeb0e21cc0fb32268557a691489ee40ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae649d18da8a7ff6d8ed709aaea9c74f"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aae649d18da8a7ff6d8ed709aaea9c74f">rrj</a></td></tr>
+<tr class="separator:aae649d18da8a7ff6d8ed709aaea9c74f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91188b78d70b7e772951253201e52401"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a91188b78d70b7e772951253201e52401">vn</a></td></tr>
+<tr class="separator:a91188b78d70b7e772951253201e52401"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d4c90a50833b296be54b61354ac4fe2"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a1d4c90a50833b296be54b61354ac4fe2">vt</a></td></tr>
+<tr class="separator:a1d4c90a50833b296be54b61354ac4fe2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aced4def355a6e09dc22ae09a5fcab550"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aced4def355a6e09dc22ae09a5fcab550">Fn</a></td></tr>
+<tr class="separator:aced4def355a6e09dc22ae09a5fcab550"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c85a39b27404b63f4d298a5aaeb0373"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a0c85a39b27404b63f4d298a5aaeb0373">Ft</a></td></tr>
+<tr class="separator:a0c85a39b27404b63f4d298a5aaeb0373"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba4b332b51cdd2ca91e279f4987d3b72"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#aba4b332b51cdd2ca91e279f4987d3b72">tvec</a></td></tr>
+<tr class="separator:aba4b332b51cdd2ca91e279f4987d3b72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb06795b323c96589da89fc536c31b01"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#acb06795b323c96589da89fc536c31b01">Ftc</a></td></tr>
+<tr class="separator:acb06795b323c96589da89fc536c31b01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e210b2b3fd99e3474ac21902609503b"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a0e210b2b3fd99e3474ac21902609503b">tspr</a></td></tr>
+<tr class="separator:a0e210b2b3fd99e3474ac21902609503b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ca89cc4beda342ce96d70e85354dc53"><td class="memItemLeft" align="right" valign="top">vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classContacts.html#a7ca89cc4beda342ce96d70e85354dc53">tsprc</a></td></tr>
+<tr class="separator:a7ca89cc4beda342ce96d70e85354dc53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><h3>template&lt;int d&gt;<br />
-class Contacts&lt; d &gt;</h3>
+<div class="textblock"><h3>template&lt;int d, bool inertiatensor = false&gt;<br />
+class Contacts&lt; d, inertiatensor &gt;</h3>
 
 <p>Calculate contact forces. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
-<a id="aaf0f12073fe14930761d3e98f363978b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaf0f12073fe14930761d3e98f363978b">&#9670;&nbsp;</a></span>compute_normalpbcloc()</h2>
+<a id="aa7143b412d8915d9b4fd0f4ee39c691f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7143b412d8915d9b4fd0f4ee39c691f">&#9670;&nbsp;</a></span>compute_normalpbcloc()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::compute_normalpbcloc </td>
+          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::compute_normalpbcloc </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;&#160;</td>
           <td class="paramname"><em>loc</em>, </td>
@@ -221,19 +221,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ac5266ad79c4953821a5ef2bd034c24d7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac5266ad79c4953821a5ef2bd034c24d7">&#9670;&nbsp;</a></span>particle_ghost_LE()</h2>
+<a id="a39064a100f7e043ea0c49f037ff62afa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39064a100f7e043ea0c49f037ff62afa">&#9670;&nbsp;</a></span>particle_ghost_LE()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::particle_ghost_LE </td>
+          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::particle_ghost_LE </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
           <td class="paramname"><em>Xi</em>, </td>
@@ -295,7 +295,7 @@ template&lt;int d&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;&#160;</td>
           <td class="paramname"><em>Contact</em>, </td>
         </tr>
         <tr>
@@ -321,19 +321,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="af33bca30e711f980ca929149947d3ad5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af33bca30e711f980ca929149947d3ad5">&#9670;&nbsp;</a></span>particle_ghost_LE_cells()</h2>
+<a id="a978def0318ce85a3f7fdb2555d0092ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a978def0318ce85a3f7fdb2555d0092ce">&#9670;&nbsp;</a></span>particle_ghost_LE_cells()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::particle_ghost_LE_cells </td>
+          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::particle_ghost_LE_cells </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
           <td class="paramname"><em>Xi</em>, </td>
@@ -395,7 +395,7 @@ template&lt;int d&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;&#160;</td>
           <td class="paramname"><em>Contact</em>, </td>
         </tr>
         <tr>
@@ -421,19 +421,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a0ffdc0be19c37250a0d98f1c47680883"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0ffdc0be19c37250a0d98f1c47680883">&#9670;&nbsp;</a></span>particle_ghost_regular()</h2>
+<a id="a921548aa9a1a6088d8ff1863ee911bd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a921548aa9a1a6088d8ff1863ee911bd2">&#9670;&nbsp;</a></span>particle_ghost_regular()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::particle_ghost_regular </td>
+          <td class="memname">void <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::particle_ghost_regular </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
           <td class="paramname"><em>Xi</em>, </td>
@@ -495,7 +495,7 @@ template&lt;int d&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;&#160;</td>
           <td class="paramname"><em>Contact</em>, </td>
         </tr>
         <tr>
@@ -522,16 +522,16 @@ template&lt;int d&gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="add6bfe7fec27e425132a96bd4a49b468"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#add6bfe7fec27e425132a96bd4a49b468">&#9670;&nbsp;</a></span>Act</h2>
+<a id="a7b59e25237032959fa60a54aa7773310"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b59e25237032959fa60a54aa7773310">&#9670;&nbsp;</a></span>Act</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classAction.html">Action</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Act</td>
+          <td class="memname"><a class="el" href="classAction.html">Action</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Act</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -540,19 +540,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ac1a086e64dbb4057ce6a2c455f0dbc18"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac1a086e64dbb4057ce6a2c455f0dbc18">&#9670;&nbsp;</a></span>cn</h2>
+<a id="a71b11be970712d684bb0503a593182c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71b11be970712d684bb0503a593182c6">&#9670;&nbsp;</a></span>cn</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::cn</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::cn</td>
         </tr>
       </table>
   </td>
@@ -564,19 +564,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="aae35309f95ae09c8135e99bbee3a312f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aae35309f95ae09c8135e99bbee3a312f">&#9670;&nbsp;</a></span>contactlength</h2>
+<a id="a3f0fe081770cb826f91156fff417e601"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f0fe081770cb826f91156fff417e601">&#9670;&nbsp;</a></span>contactlength</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::contactlength</td>
+          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::contactlength</td>
         </tr>
       </table>
   </td>
@@ -589,19 +589,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a92090f0de60af008c86f695711cb377b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a92090f0de60af008c86f695711cb377b">&#9670;&nbsp;</a></span>Coulomb</h2>
+<a id="a434e43c1d9bd97a1eb08520590981ea2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a434e43c1d9bd97a1eb08520590981ea2">&#9670;&nbsp;</a></span>Coulomb</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Coulomb</td>
+          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Coulomb</td>
         </tr>
       </table>
   </td>
@@ -613,19 +613,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="aa14159c50a53e9d6354023bc7eb0d6c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa14159c50a53e9d6354023bc7eb0d6c6">&#9670;&nbsp;</a></span>dotvrelcn</h2>
+<a id="a8e3f0a05ab452a1bcb1cf9a584c8c10e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e3f0a05ab452a1bcb1cf9a584c8c10e">&#9670;&nbsp;</a></span>dotvrelcn</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::dotvrelcn</td>
+          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::dotvrelcn</td>
         </tr>
       </table>
   </td>
@@ -637,19 +637,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ac51d04285b1b86f9ce3410548bc123f1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac51d04285b1b86f9ce3410548bc123f1">&#9670;&nbsp;</a></span>Fn</h2>
+<a id="aced4def355a6e09dc22ae09a5fcab550"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aced4def355a6e09dc22ae09a5fcab550">&#9670;&nbsp;</a></span>Fn</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Fn</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Fn</td>
         </tr>
       </table>
   </td>
@@ -661,19 +661,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a3ec1269099ddf7ba0111249c142eb300"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3ec1269099ddf7ba0111249c142eb300">&#9670;&nbsp;</a></span>Ft</h2>
+<a id="a0c85a39b27404b63f4d298a5aaeb0373"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c85a39b27404b63f4d298a5aaeb0373">&#9670;&nbsp;</a></span>Ft</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Ft</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Ft</td>
         </tr>
       </table>
   </td>
@@ -685,19 +685,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a5e6ee20e7b3031a79e94ec378b9b2e61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e6ee20e7b3031a79e94ec378b9b2e61">&#9670;&nbsp;</a></span>Ftc</h2>
+<a id="acb06795b323c96589da89fc536c31b01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb06795b323c96589da89fc536c31b01">&#9670;&nbsp;</a></span>Ftc</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Ftc</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Ftc</td>
         </tr>
       </table>
   </td>
@@ -709,19 +709,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a7011a9f13542902d5d7581e3bcab7f30"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7011a9f13542902d5d7581e3bcab7f30">&#9670;&nbsp;</a></span>ovlp</h2>
+<a id="a58f5302a12730617cf8d63ee318a20aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58f5302a12730617cf8d63ee318a20aa">&#9670;&nbsp;</a></span>ovlp</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::ovlp</td>
+          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::ovlp</td>
         </tr>
       </table>
   </td>
@@ -733,16 +733,16 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a6bf52ab3e2b70a407fc8dd6353f76a13"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6bf52ab3e2b70a407fc8dd6353f76a13">&#9670;&nbsp;</a></span>P</h2>
+<a id="aaa0f93cc0d3f2c3967a8f00e7ab5e673"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa0f93cc0d3f2c3967a8f00e7ab5e673">&#9670;&nbsp;</a></span>P</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classParameters.html">Parameters</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>&gt;* <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::P</td>
+          <td class="memname"><a class="el" href="classParameters.html">Parameters</a>&lt;<a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>,inertiatensor&gt;* <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::P</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -751,16 +751,16 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a366b8a359b3e20833d9d1c372fb276df"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a366b8a359b3e20833d9d1c372fb276df">&#9670;&nbsp;</a></span>particle_ghost</h2>
+<a id="a6a94ab7e3f468b7d99e5227a2dc36cb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a94ab7e3f468b7d99e5227a2dc36cb7">&#9670;&nbsp;</a></span>particle_ghost</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">void(Contacts::* <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::particle_ghost) (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td>
+          <td class="memname">void(Contacts::* <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::particle_ghost) (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegai, double ri, double mi, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Xj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Vj, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Omegaj, double rj, double mj, <a class="el" href="classcp.html">cp</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt; &amp;<a class="el" href="group__CoarseGraining.html#ggaa01498a3ceb2fa74dc9536c16caef1daa9c1d0d502acdb7e7eed8d86d264f55b5">Contact</a>, bool isdumptime)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -769,19 +769,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a66fbb1c2ce554c026d5c71c35eeb2fb9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a66fbb1c2ce554c026d5c71c35eeb2fb9">&#9670;&nbsp;</a></span>rri</h2>
+<a id="aeb0e21cc0fb32268557a691489ee40ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb0e21cc0fb32268557a691489ee40ae">&#9670;&nbsp;</a></span>rri</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::rri</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::rri</td>
         </tr>
       </table>
   </td>
@@ -793,19 +793,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ae9235175d59409e70071be272cc07da2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9235175d59409e70071be272cc07da2">&#9670;&nbsp;</a></span>rrj</h2>
+<a id="aae649d18da8a7ff6d8ed709aaea9c74f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae649d18da8a7ff6d8ed709aaea9c74f">&#9670;&nbsp;</a></span>rrj</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::rrj</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::rrj</td>
         </tr>
       </table>
   </td>
@@ -817,16 +817,16 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ae1ce99fb74d0f47ad29652e7b858d996"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae1ce99fb74d0f47ad29652e7b858d996">&#9670;&nbsp;</a></span>Torquei</h2>
+<a id="aff6395436b53d186f8ee6673b398f57d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff6395436b53d186f8ee6673b398f57d">&#9670;&nbsp;</a></span>Torquei</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt; double &gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Torquei</td>
+          <td class="memname">vector&lt; double &gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Torquei</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -835,16 +835,16 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a9db6ec0ec643de378f972431068a9584"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9db6ec0ec643de378f972431068a9584">&#9670;&nbsp;</a></span>Torquej</h2>
+<a id="a9a827069f346e6fcb8b6c2af547151d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a827069f346e6fcb8b6c2af547151d3">&#9670;&nbsp;</a></span>Torquej</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt; double &gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::Torquej</td>
+          <td class="memname">vector&lt; double &gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::Torquej</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -853,19 +853,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a3346117c33b0dc6ea20198bb161f2ebc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3346117c33b0dc6ea20198bb161f2ebc">&#9670;&nbsp;</a></span>tspr</h2>
+<a id="a0e210b2b3fd99e3474ac21902609503b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e210b2b3fd99e3474ac21902609503b">&#9670;&nbsp;</a></span>tspr</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tspr</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tspr</td>
         </tr>
       </table>
   </td>
@@ -877,19 +877,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a09da9d98265bbd48fdea540c59ca4806"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09da9d98265bbd48fdea540c59ca4806">&#9670;&nbsp;</a></span>tsprc</h2>
+<a id="a7ca89cc4beda342ce96d70e85354dc53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ca89cc4beda342ce96d70e85354dc53">&#9670;&nbsp;</a></span>tsprc</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tsprc</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tsprc</td>
         </tr>
       </table>
   </td>
@@ -901,19 +901,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ad4d00cb9475dde5f0f49c9cbdfeb99d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad4d00cb9475dde5f0f49c9cbdfeb99d9">&#9670;&nbsp;</a></span>tsprcn</h2>
+<a id="a84043885b2d054561e1a36b3f9134668"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84043885b2d054561e1a36b3f9134668">&#9670;&nbsp;</a></span>tsprcn</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tsprcn</td>
+          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tsprcn</td>
         </tr>
       </table>
   </td>
@@ -925,19 +925,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a972fa0700814fed8d6749bf0c2be3534"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a972fa0700814fed8d6749bf0c2be3534">&#9670;&nbsp;</a></span>tsprn</h2>
+<a id="ac63d7f846ba4fecdebb2520b2d16ecb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac63d7f846ba4fecdebb2520b2d16ecb2">&#9670;&nbsp;</a></span>tsprn</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tsprn</td>
+          <td class="memname">double <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tsprn</td>
         </tr>
       </table>
   </td>
@@ -949,19 +949,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="ab15a0215aede027e9bdbe9e301e0ef4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab15a0215aede027e9bdbe9e301e0ef4a">&#9670;&nbsp;</a></span>tvec</h2>
+<a id="aba4b332b51cdd2ca91e279f4987d3b72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba4b332b51cdd2ca91e279f4987d3b72">&#9670;&nbsp;</a></span>tvec</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::tvec</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::tvec</td>
         </tr>
       </table>
   </td>
@@ -973,19 +973,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a209af4c3a202bb19df713c1d698cc0b7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a209af4c3a202bb19df713c1d698cc0b7">&#9670;&nbsp;</a></span>vn</h2>
+<a id="a91188b78d70b7e772951253201e52401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91188b78d70b7e772951253201e52401">&#9670;&nbsp;</a></span>vn</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::vn</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::vn</td>
         </tr>
       </table>
   </td>
@@ -997,16 +997,16 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a34cb903083c19bede3521d10ae779fa6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a34cb903083c19bede3521d10ae779fa6">&#9670;&nbsp;</a></span>vrel</h2>
+<a id="a4d818ea5ed7811695bc910fc6a464abf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d818ea5ed7811695bc910fc6a464abf">&#9670;&nbsp;</a></span>vrel</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt; double &gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::vrel</td>
+          <td class="memname">vector&lt; double &gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::vrel</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1015,19 +1015,19 @@ template&lt;int d&gt; </div>
 
 </div>
 </div>
-<a id="a5df19112b59443e91cc6833b1d63ef40"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5df19112b59443e91cc6833b1d63ef40">&#9670;&nbsp;</a></span>vt</h2>
+<a id="a1d4c90a50833b296be54b61354ac4fe2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d4c90a50833b296be54b61354ac4fe2">&#9670;&nbsp;</a></span>vt</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;int d&gt; </div>
+template&lt;int d, bool inertiatensor = false&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::vt</td>
+          <td class="memname">vector&lt;double&gt; <a class="el" href="classContacts.html">Contacts</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a>, inertiatensor &gt;::vt</td>
         </tr>
       </table>
   </td>

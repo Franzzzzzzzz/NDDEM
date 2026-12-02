@@ -113,16 +113,26 @@ $(function() {
 </li>
 </ul>
 </li>
-<li><code>boxes</code>: array. Number of boxes in each dimension.</li>
+<li><code>boxes</code>: array. Number of boxes in each dimension. <code>[[x0min, x1min, x2min ...], [x0max, x1max, x2max ...]]</code></li>
 <li><code>boundaries</code>: volume that is coarse-grained. Do not specify in order to process the whole simulation (if the simulation bounds are saved in the input file).</li>
-<li><code>window: [Rect3D | Sphere3DIntersect | SphereNDIntersect | RectND | Hann3D | Lucy3D | Lucy3DFancyInt | LucyND | LucyND_Periodic]</code>: shape of the averaging window. <code>Rect3D</code> is a misnommer, as it is actually a sphere 3D.</li>
+<li><code>window: [Rect3D | Ellipsoid | Sphere3DIntersect | SphereNDIntersect | RectND | Hann3D | Lucy3D | Lucy3D_half | Lucy3D_scale | Lucy3DFancyInt | LucyND | LucyND_Periodic]</code>: shape of the averaging window. <code>Rect3D</code> is a misnommer, as it is actually a sphere 3D.</li>
 <li><code>window size</code>: size of the averaging window.</li>
+<li><code>save window</code>: integer. for debugging mostly, export a vtk file of the window corresponding to the coarse graining point indicated.</li>
 <li><code>extra fields</code>: array of extrafield objects, to allow for computation of arbitrary fields.<ul>
 <li><code>name</code>: name of the field to compute. Should be unique.</li>
 <li><code>type: [Particle | Contact | Fluctuation]</code> &ndash; Type of field. <code>Particle</code> will be calculated during Pass 1, <code>Contact</code> and <code>Fluctuation</code> are not implemented as of 2022-09-26.</li>
 <li><code>tensor order: [0|1|2]</code> &ndash; 0 is scalar, 1 is vector, 2 is second order tensor.</li>
 </ul>
 </li>
+</ul>
+<h4>Advanced features</h4>
+<ul>
+<li><code>particle shape: [Dirac | Sphere | Ellipsoid]</code>: Dirac, the default, perform the usual coarse-graining. For other shapes, the window used will be convolved with the indicated particle shape. Currently the integral is performed through Monte-Carlo integration, except for</li>
+<li><code>force mc</code>: force the monte-carlo spatial integration</li>
+<li><code>monte-carlo samples</code>: number of sample for the monte-carlo spatial integration</li>
+<li><code>window scaling: [sx, sy, sz]</code>: scaling in x, y, z, of the window. The scaling is applied before the potential rotation of the window.</li>
+<li><code>euler angles boxes</code>: allow for coarse-graining along different window orientation. Three integer representing the number of angles along the roll, pitch, yaw, in that order.</li>
+<li><code>euler angles boundaries</code>: ranges to use for the euler angles, in degrees. The full range is used (ie. there are boxes with center at the min and max).</li>
 </ul>
 <h3>Time handling</h3>
 <ul>
@@ -131,7 +141,11 @@ $(function() {
 <li><code>time average: [None | Intermediate | Final | Intermediate and Final | Pre pass 5 | Intermediate and pre pass 5]</code>: when to time average. <code>Intermediate</code> averages before pass 2 to better calculate the fluctuations. <code>Final</code> averages the final fields after having calculated derived fields. <code>Pre pass 5</code> perform the average first, and then calculate the derived fields. <br  />
 </li>
 <li><code>savefile</code>: name of the final file (no extension)</li>
-<li><code>saveformat: [mat | vtk | numpy | netCDF]</code>: output file format. Can be an array for multiple output format at once. </li>
+<li><code>saveformat: [csv | mat | vtk | numpy | netCDF]</code>: output file format. Can be an array for multiple output format at once.<ul>
+<li><code>csv</code> can be given <code>stdout</code> or <code>stderr</code> to write to the terminal, or pipe</li>
+<li>̀vtk` only properly works in 3D </li>
+</ul>
+</li>
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->

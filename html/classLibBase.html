@@ -64,6 +64,8 @@ $(function() {
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="classLibBase-members.html">List of all members</a>  </div>
   <div class="headertitle">
 <div class="title">LibBase Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div>  </div>
@@ -82,15 +84,19 @@ $(function() {
  <div class="center">
   <img src="classLibBase.png" usemap="#LibBase_map" alt=""/>
   <map id="LibBase_map" name="LibBase_map">
-<area href="classLibHann3D.html" alt="LibHann3D" shape="rect" coords="217,56,424,80"/>
-<area href="classLibLucy3D.html" alt="LibLucy3D" shape="rect" coords="217,112,424,136"/>
-<area href="classLibLucyND.html" alt="LibLucyND" shape="rect" coords="217,168,424,192"/>
-<area href="classLibRVE.html" alt="LibRVE" shape="rect" coords="217,224,424,248"/>
-<area href="classLibRect3D.html" alt="LibRect3D" shape="rect" coords="217,280,424,304"/>
-<area href="classLibRectND.html" alt="LibRectND" shape="rect" coords="217,336,424,360"/>
-<area href="classLibSphere3DIntersect.html" alt="LibSphere3DIntersect" shape="rect" coords="217,392,424,416"/>
-<area href="classLibSphere3DIntersect__MonteCarlo.html" alt="LibSphere3DIntersect_MonteCarlo" shape="rect" coords="217,448,424,472"/>
-<area href="classLibSphereNDIntersect.html" alt="LibSphereNDIntersect" shape="rect" coords="217,504,424,528"/>
+<area href="classLibAngular.html" alt="LibAngular" shape="rect" coords="193,56,376,80"/>
+<area href="classLibDirac3D.html" alt="LibDirac3D" shape="rect" coords="193,112,376,136"/>
+<area href="classLibHann3D.html" alt="LibHann3D" shape="rect" coords="193,168,376,192"/>
+<area href="classLibLucy3D.html" alt="LibLucy3D" shape="rect" coords="193,224,376,248"/>
+<area href="classLibLucyND.html" alt="LibLucyND" shape="rect" coords="193,280,376,304"/>
+<area href="classLibLucy__AngularAxisymmetric.html" alt="LibLucy_AngularAxisymmetric" shape="rect" coords="193,336,376,360"/>
+<area href="classLibMonteCarloIntersect3D.html" alt="LibMonteCarloIntersect3D" shape="rect" coords="193,392,376,416"/>
+<area href="classLibRVE.html" alt="LibRVE" shape="rect" coords="193,448,376,472"/>
+<area href="classLibRect3D.html" alt="LibRect3D" shape="rect" coords="193,504,376,528"/>
+<area href="classLibRectND.html" alt="LibRectND" shape="rect" coords="193,560,376,584"/>
+<area href="classLibRect__AngularAxisymmetric.html" alt="LibRect_AngularAxisymmetric" shape="rect" coords="193,616,376,640"/>
+<area href="classLibSphere3DIntersect.html" alt="LibSphere3DIntersect" shape="rect" coords="193,672,376,696"/>
+<area href="classLibSphereNDIntersect.html" alt="LibSphereNDIntersect" shape="rect" coords="193,728,376,752"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -102,19 +108,27 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:abef83393010aa96a026a4b470a8bd845"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5e0fa34f922e6f2aa342f60b4e9b8a9f"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a5e0fa34f922e6f2aa342f60b4e9b8a9f">~LibBase</a> ()</td></tr>
 <tr class="separator:a5e0fa34f922e6f2aa342f60b4e9b8a9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6bd770ccc2dcaaea9fb3ae5dfc7f9965"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a6bd770ccc2dcaaea9fb3ae5dfc7f9965">window</a> (double)=0</td></tr>
-<tr class="separator:a6bd770ccc2dcaaea9fb3ae5dfc7f9965"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a38e0866be56b009c929ab0a763a7428a"><td class="memItemLeft" align="right" valign="top">virtual std::pair&lt; double, double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a38e0866be56b009c929ab0a763a7428a">window_contact_weight</a> (int p, int q, <a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;loc)</td></tr>
-<tr class="separator:a38e0866be56b009c929ab0a763a7428a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a92b7f6d928d9330e49890990b951571b"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a92b7f6d928d9330e49890990b951571b">window_int</a> (double r1, double r2)</td></tr>
-<tr class="separator:a92b7f6d928d9330e49890990b951571b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9f2dbb57a6dc7987f8a93e79fab58879"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a9f2dbb57a6dc7987f8a93e79fab58879">window_avg</a> (double r1, double r2)</td></tr>
-<tr class="separator:a9f2dbb57a6dc7987f8a93e79fab58879"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a817885ba4a9e1c220b1f3ec8a70a239f"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a817885ba4a9e1c220b1f3ec8a70a239f">distance</a> (int id, <a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> loc)</td></tr>
-<tr class="memdesc:a817885ba4a9e1c220b1f3ec8a70a239f"><td class="mdescLeft">&#160;</td><td class="mdescRight">function for mixed particle id / vector informations.  <a href="classLibBase.html#a817885ba4a9e1c220b1f3ec8a70a239f">More...</a><br /></td></tr>
-<tr class="separator:a817885ba4a9e1c220b1f3ec8a70a239f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91f4f839a42910023c186fc0e1656f40"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a91f4f839a42910023c186fc0e1656f40">window_weight</a> (int, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;, <a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;)=0</td></tr>
+<tr class="separator:a91f4f839a42910023c186fc0e1656f40"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9efbad93a6e9f9b71e478474dcb34a27"><td class="memItemLeft" align="right" valign="top">virtual std::pair&lt; double, double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a9efbad93a6e9f9b71e478474dcb34a27">window_contact_weight</a> (int p, int q, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;loc, <a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;<a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a83cebb59ffa09dab5196a6b2b374af6d">orient</a>)</td></tr>
+<tr class="separator:a9efbad93a6e9f9b71e478474dcb34a27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b5082ae5705f617fad41038a1b5c409"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a1b5082ae5705f617fad41038a1b5c409">distance</a> (int id, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;loc)</td></tr>
+<tr class="memdesc:a1b5082ae5705f617fad41038a1b5c409"><td class="mdescLeft">&#160;</td><td class="mdescRight">function for mixed particle id / vector informations.  <a href="classLibBase.html#a1b5082ae5705f617fad41038a1b5c409">More...</a><br /></td></tr>
+<tr class="separator:a1b5082ae5705f617fad41038a1b5c409"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac06f0ea047cbbfa88f898c9312b15ff1"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#ac06f0ea047cbbfa88f898c9312b15ff1">cutoff</a> (void)</td></tr>
 <tr class="separator:ac06f0ea047cbbfa88f898c9312b15ff1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99f2867b604e4c8fca6ddabdc6aee82d"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a99f2867b604e4c8fca6ddabdc6aee82d">window_function</a> (double r)</td></tr>
+<tr class="separator:a99f2867b604e4c8fca6ddabdc6aee82d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef4c61de4e3139302b4cb4bd5d53b0d4"><td class="memItemLeft" align="right" valign="top">virtual std::tuple&lt; std::array&lt; double, 3 &gt;, double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#aef4c61de4e3139302b4cb4bd5d53b0d4">get_sampling_point</a> (<a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;loc, <a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;<a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a83cebb59ffa09dab5196a6b2b374af6d">orient</a>, std::array&lt; double, 3 &gt; scaling={1.0, 1.0, 1.0}, <a class="el" href="stdint_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a> halved=0)</td></tr>
+<tr class="separator:aef4c61de4e3139302b4cb4bd5d53b0d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abacb140fdd16dca07460c6ac03259a4e"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#abacb140fdd16dca07460c6ac03259a4e">get_sampling_volume</a> ()</td></tr>
+<tr class="separator:abacb140fdd16dca07460c6ac03259a4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab63c0a10c2ad682aeb95faf7a1a2c8c9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#ab63c0a10c2ad682aeb95faf7a1a2c8c9">export_window</a> (std::string filename, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;loc, <a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;<a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a83cebb59ffa09dab5196a6b2b374af6d">orient</a>)</td></tr>
+<tr class="separator:ab63c0a10c2ad682aeb95faf7a1a2c8c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a815e2eff5a30a76dc1eac6e0dc1b171e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a815e2eff5a30a76dc1eac6e0dc1b171e">disp_name</a> ()</td></tr>
+<tr class="separator:a815e2eff5a30a76dc1eac6e0dc1b171e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37ddba7a6b3fcc1fe3abb17d462e755c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a37ddba7a6b3fcc1fe3abb17d462e755c">reset_rng</a> (int seed)</td></tr>
+<tr class="separator:a37ddba7a6b3fcc1fe3abb17d462e755c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -124,6 +138,24 @@ Public Attributes</h2></td></tr>
 <tr class="separator:adf7b633f5b2ad77c6546eca4eaeb43bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab54913273a5ae3856779043d450f4e94"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#ab54913273a5ae3856779043d450f4e94">d</a></td></tr>
 <tr class="separator:ab54913273a5ae3856779043d450f4e94"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad42e9df72577c52e83307bac41680b34"><td class="memItemLeft" align="right" valign="top">std::optional&lt; std::array&lt; double, 3 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#ad42e9df72577c52e83307bac41680b34">mainaxis</a> ={}</td></tr>
+<tr class="separator:ad42e9df72577c52e83307bac41680b34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a14eb4a511ec24fa4adcdc7bb14cc239c"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a14eb4a511ec24fa4adcdc7bb14cc239c">window_int</a> (int p, int q, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;loc, <a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;<a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a83cebb59ffa09dab5196a6b2b374af6d">orient</a>)</td></tr>
+<tr class="separator:a14eb4a511ec24fa4adcdc7bb14cc239c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a363895479bcd7bdf3424955072f9e401"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a363895479bcd7bdf3424955072f9e401">window_avg</a> (int p, int q, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;loc, <a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;<a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431a83cebb59ffa09dab5196a6b2b374af6d">orient</a>)</td></tr>
+<tr class="separator:a363895479bcd7bdf3424955072f9e401"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
+Protected Attributes</h2></td></tr>
+<tr class="memitem:a6dbbb7326927d4e8fec5b8c09344dcc1"><td class="memItemLeft" align="right" valign="top">std::mt19937_64&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a6dbbb7326927d4e8fec5b8c09344dcc1">gen</a> =std::mt19937_64(1234567)</td></tr>
+<tr class="separator:a6dbbb7326927d4e8fec5b8c09344dcc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6947dafab8959b6fcd9f9d29f9478c48"><td class="memItemLeft" align="right" valign="top">std::uniform_real_distribution&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#a6947dafab8959b6fcd9f9d29f9478c48">random</a> =std::uniform_real_distribution&lt;double&gt;(-1.0, 1.0)</td></tr>
+<tr class="separator:a6947dafab8959b6fcd9f9d29f9478c48"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acdff0320b27e8449c475c351deee0df7"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classLibBase.html#acdff0320b27e8449c475c351deee0df7">name</a></td></tr>
+<tr class="separator:acdff0320b27e8449c475c351deee0df7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A window base class that needs to be specialised to a specific CG window. </p>
@@ -245,12 +277,39 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classLibSphere3DIntersect__MonteCarlo.html#af3523afae64b3ee27fdd9e95a2294d83">LibSphere3DIntersect_MonteCarlo</a>, <a class="el" href="classLibSphereNDIntersect.html#a0db08d691a954e75bdd89e7bc1ceac5d">LibSphereNDIntersect</a>, <a class="el" href="classLibSphere3DIntersect.html#a4a9d483cadfe1f9b49384ca2a25c0356">LibSphere3DIntersect</a>, and <a class="el" href="classLibLucy3D.html#a410f7486405acfaee683209801c5cdb5">LibLucy3D</a>.</p>
+<p>Reimplemented in <a class="el" href="classLibSphereNDIntersect.html#a0db08d691a954e75bdd89e7bc1ceac5d">LibSphereNDIntersect</a>, <a class="el" href="classLibSphere3DIntersect.html#a4a9d483cadfe1f9b49384ca2a25c0356">LibSphere3DIntersect</a>, <a class="el" href="classLibMonteCarloIntersect3D.html#abe32437579b85423c6c6e96760882352">LibMonteCarloIntersect3D</a>, <a class="el" href="classLibRect3D__scale.html#a9b4884044e55bfb34f27035759a0ca54">LibRect3D_scale</a>, <a class="el" href="classLibLucy3D__scale.html#a0f970a76ecfea0ed24af72311ea0c8b6">LibLucy3D_scale</a>, <a class="el" href="classLibLucy3D.html#a18bd19a4771d40dd25f1987c9443e8af">LibLucy3D</a>, and <a class="el" href="classLibDirac3D.html#a2eae4608a61d83c7a61365d8757a88d5">LibDirac3D</a>.</p>
 
 </div>
 </div>
-<a id="a817885ba4a9e1c220b1f3ec8a70a239f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a817885ba4a9e1c220b1f3ec8a70a239f">&#9670;&nbsp;</a></span>distance()</h2>
+<a id="a815e2eff5a30a76dc1eac6e0dc1b171e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a815e2eff5a30a76dc1eac6e0dc1b171e">&#9670;&nbsp;</a></span>disp_name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void LibBase::disp_name </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented in <a class="el" href="classLibAngular.html#a0f432f75c238ac1dd1d04d776a32508c">LibAngular</a>, and <a class="el" href="classLibMonteCarloIntersect3D.html#ac557e8189de889aa4a332cef6b64a061">LibMonteCarloIntersect3D</a>.</p>
+
+</div>
+</div>
+<a id="a1b5082ae5705f617fad41038a1b5c409"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b5082ae5705f617fad41038a1b5c409">&#9670;&nbsp;</a></span>distance()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -267,7 +326,7 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a>&#160;</td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
           <td class="paramname"><em>loc</em>&#160;</td>
         </tr>
         <tr>
@@ -285,12 +344,12 @@ Public Attributes</h2></td></tr>
 
 <p>function for mixed particle id / vector informations. </p>
 
-<p>Reimplemented in <a class="el" href="classLibRVE.html#a56f93728f30f4711df5b0408aeb86fa6">LibRVE</a>, <a class="el" href="classLibLucyND__Periodic.html#a782a6b1cb17f513e945e4519579a10d6">LibLucyND_Periodic</a>, <a class="el" href="classLibSphere3DIntersect__MonteCarlo.html#acc98fc61302954c92e2a511d1837bebb">LibSphere3DIntersect_MonteCarlo</a>, <a class="el" href="classLibSphereNDIntersect.html#a8644c28c23776a1a48192cb1714d5c77">LibSphereNDIntersect</a>, and <a class="el" href="classLibSphere3DIntersect.html#af27b7220802b75e1ae0268c53d44f753">LibSphere3DIntersect</a>.</p>
+<p>Reimplemented in <a class="el" href="classLibRVE.html#af8ce8a6baf4cfbf68e975a3f7ccbacdd">LibRVE</a>, and <a class="el" href="classLibLucyND__Periodic.html#a9633c80c59fe9314e09b01bd1bb17efa">LibLucyND_Periodic</a>.</p>
 
 </div>
 </div>
-<a id="a6bd770ccc2dcaaea9fb3ae5dfc7f9965"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6bd770ccc2dcaaea9fb3ae5dfc7f9965">&#9670;&nbsp;</a></span>window()</h2>
+<a id="ab63c0a10c2ad682aeb95faf7a1a2c8c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab63c0a10c2ad682aeb95faf7a1a2c8c9">&#9670;&nbsp;</a></span>export_window()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -299,44 +358,70 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual double LibBase::window </td>
+          <td class="memname">int LibBase::export_window </td>
           <td>(</td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Implemented in <a class="el" href="classLibRVE.html#a1facf4bb167721278b89e843b4d7bd91">LibRVE</a>, <a class="el" href="classLibLucyND.html#a968429cfa4a5881dbad261fffa73ea52">LibLucyND</a>, <a class="el" href="classLibHann3D.html#a2e9b4733b7f9e7e44818f2302a98857f">LibHann3D</a>, <a class="el" href="classLibSphere3DIntersect__MonteCarlo.html#a1ea1bad9e6449b540db4dc270151074d">LibSphere3DIntersect_MonteCarlo</a>, <a class="el" href="classLibSphereNDIntersect.html#a8fbfb5df4451afbc77cefff48527f28a">LibSphereNDIntersect</a>, <a class="el" href="classLibSphere3DIntersect.html#a39d7cf76d0a3b32ac68f460d99e7c7b1">LibSphere3DIntersect</a>, <a class="el" href="classLibRectND.html#a30c5c4e3450efeec553c9175d4d1d693">LibRectND</a>, <a class="el" href="classLibRect3D.html#a830b5bd8c1be80344bf71455c85e9b78">LibRect3D</a>, and <a class="el" href="classLibLucy3D.html#a01bdf7bbe206de2e49c86abde6b2a8e0">LibLucy3D</a>.</p>
-
-</div>
-</div>
-<a id="a9f2dbb57a6dc7987f8a93e79fab58879"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f2dbb57a6dc7987f8a93e79fab58879">&#9670;&nbsp;</a></span>window_avg()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual double LibBase::window_avg </td>
-          <td>(</td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>r1</em>, </td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>filename</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>r2</em>&#160;</td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>loc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;&#160;</td>
+          <td class="paramname"><em>orient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aef4c61de4e3139302b4cb4bd5d53b0d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef4c61de4e3139302b4cb4bd5d53b0d4">&#9670;&nbsp;</a></span>get_sampling_point()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual std::tuple&lt;std::array&lt;double,3&gt;,double&gt; LibBase::get_sampling_point </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>loc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;&#160;</td>
+          <td class="paramname"><em>orient</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::array&lt; double, 3 &gt;&#160;</td>
+          <td class="paramname"><em>scaling</em> = <code>{1.0,1.0,1.0}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="stdint_8h.html#aba7bc1797add20fe3efdf37ced1182c5">uint8_t</a>&#160;</td>
+          <td class="paramname"><em>halved</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -351,12 +436,113 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classLibSphere3DIntersect__MonteCarlo.html#a3fdad913d5bbf2e37fcacbb905f36a8e">LibSphere3DIntersect_MonteCarlo</a>, <a class="el" href="classLibSphereNDIntersect.html#a6e3bb765a554a8c18bd61de43807e419">LibSphereNDIntersect</a>, and <a class="el" href="classLibSphere3DIntersect.html#a11058b0a5283d87794e3b0fde93732e6">LibSphere3DIntersect</a>.</p>
+<p>Reimplemented in <a class="el" href="classLibRect3D__halfinterface.html#ac8bddf613a1abc7340404f51b40e9faf">LibRect3D_halfinterface</a>, <a class="el" href="classLibRect3D__half.html#ad0363980b6fe095f8c3514b06b57d662">LibRect3D_half</a>, <a class="el" href="classLibLucy3D__halfinterface.html#a1ac5061ee1acdccb2aa3dc6b60b71abc">LibLucy3D_halfinterface</a>, and <a class="el" href="classLibLucy3D__half.html#acde52aa00f17adc67b887a52d50c1a64">LibLucy3D_half</a>.</p>
 
 </div>
 </div>
-<a id="a38e0866be56b009c929ab0a763a7428a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a38e0866be56b009c929ab0a763a7428a">&#9670;&nbsp;</a></span>window_contact_weight()</h2>
+<a id="abacb140fdd16dca07460c6ac03259a4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abacb140fdd16dca07460c6ac03259a4e">&#9670;&nbsp;</a></span>get_sampling_volume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double LibBase::get_sampling_volume </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented in <a class="el" href="classLibRect3D__scale.html#adecd5de712b93c05e05039d5e808877a">LibRect3D_scale</a>, <a class="el" href="classLibRect3D__halfinterface.html#aa07804db03ccc76cb097ca644cb6bc97">LibRect3D_halfinterface</a>, <a class="el" href="classLibRect3D__half.html#abd38a3924ac15e391aecbecc57909767">LibRect3D_half</a>, <a class="el" href="classLibLucy3D__scale.html#ae543e7de9134ba6ec167b41a9a5d4f4a">LibLucy3D_scale</a>, <a class="el" href="classLibLucy3D__halfinterface.html#a82783e27ddb53047f48ad83730bacecf">LibLucy3D_halfinterface</a>, and <a class="el" href="classLibLucy3D__half.html#a6ebdc049c6466ff4f57674ac49f00b98">LibLucy3D_half</a>.</p>
+
+</div>
+</div>
+<a id="a37ddba7a6b3fcc1fe3abb17d462e755c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37ddba7a6b3fcc1fe3abb17d462e755c">&#9670;&nbsp;</a></span>reset_rng()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LibBase::reset_rng </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>seed</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a363895479bcd7bdf3424955072f9e401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a363895479bcd7bdf3424955072f9e401">&#9670;&nbsp;</a></span>window_avg()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double LibBase::window_avg </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>q</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>loc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;&#160;</td>
+          <td class="paramname"><em>orient</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9efbad93a6e9f9b71e478474dcb34a27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9efbad93a6e9f9b71e478474dcb34a27">&#9670;&nbsp;</a></span>window_contact_weight()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -379,8 +565,14 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="zconf_8h.html#a2c212835823e3c54a8ab6d95c652660e">const</a> <a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;&#160;</td>
-          <td class="paramname"><em>loc</em>&#160;</td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>loc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;&#160;</td>
+          <td class="paramname"><em>orient</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -395,12 +587,40 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classLibSphereNDIntersect.html#a658f57d962a28c43848bacbe889a5a73">LibSphereNDIntersect</a>, <a class="el" href="classLibSphere3DIntersect.html#a9d2283b818a3bbbefe38ea56c0e53a84">LibSphere3DIntersect</a>, and <a class="el" href="classLibLucy3DFancyInt.html#aa3bd7084095baa2df5a76036a47cd355">LibLucy3DFancyInt</a>.</p>
+<p>Reimplemented in <a class="el" href="classLibSphereNDIntersect.html#a3ea3ea9d216a932f49fbd2ac2b2b46c6">LibSphereNDIntersect</a>, <a class="el" href="classLibSphere3DIntersect.html#afdfc79655bfeda289fcb6bcbafc7cbe3">LibSphere3DIntersect</a>, and <a class="el" href="classLibLucy3DFancyInt.html#a5e065b1e09edc9b0ce54a15f26d5745d">LibLucy3DFancyInt</a>.</p>
 
 </div>
 </div>
-<a id="a92b7f6d928d9330e49890990b951571b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a92b7f6d928d9330e49890990b951571b">&#9670;&nbsp;</a></span>window_int()</h2>
+<a id="a99f2867b604e4c8fca6ddabdc6aee82d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99f2867b604e4c8fca6ddabdc6aee82d">&#9670;&nbsp;</a></span>window_function()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double LibBase::window_function </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>r</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented in <a class="el" href="classLibHann3D.html#aa8adfd6f4786f93170cf130aec42dae8">LibHann3D</a>, <a class="el" href="classLibRectND.html#a105b93f046f58fdedd639ac0b2b50c8f">LibRectND</a>, <a class="el" href="classLibRect3D__halfinterface.html#af4c6619e788eb8c81c3d8977998a71a4">LibRect3D_halfinterface</a>, <a class="el" href="classLibRect3D__half.html#ad6212d876941704ad387c4e4a8026b6b">LibRect3D_half</a>, <a class="el" href="classLibRect3D.html#a0d467268bf1b8f5bd500f3fd62dc0120">LibRect3D</a>, <a class="el" href="classLibLucy3D__halfinterface.html#aa7f2994ae798b8957c50ce4895b6827a">LibLucy3D_halfinterface</a>, <a class="el" href="classLibLucy3D__half.html#a7605e0915b24b8d562fa19aedd80657e">LibLucy3D_half</a>, and <a class="el" href="classLibLucy3D.html#ae3e2f8213c1a919d04dc2838a006a577">LibLucy3D</a>.</p>
+
+</div>
+</div>
+<a id="a14eb4a511ec24fa4adcdc7bb14cc239c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14eb4a511ec24fa4adcdc7bb14cc239c">&#9670;&nbsp;</a></span>window_int()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -411,14 +631,26 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="memname">virtual double LibBase::window_int </td>
           <td>(</td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>r1</em>, </td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double&#160;</td>
-          <td class="paramname"><em>r2</em>&#160;</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>q</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>loc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;&#160;</td>
+          <td class="paramname"><em>orient</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -428,10 +660,54 @@ Public Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a91f4f839a42910023c186fc0e1656f40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91f4f839a42910023c186fc0e1656f40">&#9670;&nbsp;</a></span>window_weight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual double LibBase::window_weight </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="WindowLibrary_8h.html#a140c7c77ad6fa2356e0b7c4c988edc86">cquat</a> &amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implemented in <a class="el" href="classLibRVE.html#ae99bb0b023e2a2e9e04817bb0581144d">LibRVE</a>, <a class="el" href="classLibLucyND.html#a2c76720e867d05ca7cfd5ec2c3659645">LibLucyND</a>, <a class="el" href="classLibHann3D.html#afbcc958e5300d79733d34515bf781742">LibHann3D</a>, <a class="el" href="classLibSphereNDIntersect.html#a7345b1765314dc91398c1eafc7f5685f">LibSphereNDIntersect</a>, <a class="el" href="classLibSphere3DIntersect.html#abc18474f5cd7a42499f3a3a6358f2881">LibSphere3DIntersect</a>, <a class="el" href="classLibDirac3D.html#a6c8e5dd20175cd7753d9288c1ea2acca">LibDirac3D</a>, <a class="el" href="classLibRectND.html#a06ea6e0791e65ed963c3bc1ab3bcd6fc">LibRectND</a>, <a class="el" href="classLibRect3D__scale.html#a9588cdfed620bd8d4d091bb7c1e9641f">LibRect3D_scale</a>, <a class="el" href="classLibRect3D__halfinterface.html#a5cb4946fc07481227d01ed2acb5908f0">LibRect3D_halfinterface</a>, <a class="el" href="classLibRect3D__half.html#aef54d7776efe092def20538abcf31447">LibRect3D_half</a>, <a class="el" href="classLibRect3D.html#a8ddf8149a8bae037b25927a0bac7b727">LibRect3D</a>, <a class="el" href="classLibLucy3D__scale.html#a7cad406a4be45996bfab339789390f12">LibLucy3D_scale</a>, <a class="el" href="classLibLucy3D__halfinterface.html#a548033d3709e28b433eca43afb0a8d74">LibLucy3D_halfinterface</a>, <a class="el" href="classLibLucy3D__half.html#a818fac6925ddd3eecb76d62e864de715">LibLucy3D_half</a>, <a class="el" href="classLibLucy3D.html#a22171bc6fb623bfc9867c1646ea16b70">LibLucy3D</a>, <a class="el" href="classLibLucy__AngularAxisymmetric.html#a754b36c8b879db8441d0d7c21817b4d5">LibLucy_AngularAxisymmetric</a>, <a class="el" href="classLibRect__AngularAxisymmetric.html#ae9208a4f1cf6e8c9f16fb8490e6abfab">LibRect_AngularAxisymmetric</a>, <a class="el" href="classLibAngular.html#aa76233892ef25963d01335143a35d3ab">LibAngular</a>, and <a class="el" href="classLibMonteCarloIntersect3D.html#a6c27493f0c41b5dba14774ae5a14aab1">LibMonteCarloIntersect3D</a>.</p>
 
 </div>
 </div>
@@ -460,6 +736,86 @@ Public Attributes</h2></td></tr>
           <td class="memname">struct <a class="el" href="structData.html">Data</a>* LibBase::data</td>
         </tr>
       </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6dbbb7326927d4e8fec5b8c09344dcc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dbbb7326927d4e8fec5b8c09344dcc1">&#9670;&nbsp;</a></span>gen</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::mt19937_64 LibBase::gen =std::mt19937_64(1234567)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad42e9df72577c52e83307bac41680b34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad42e9df72577c52e83307bac41680b34">&#9670;&nbsp;</a></span>mainaxis</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;std::array&lt;double,3&gt; &gt; LibBase::mainaxis ={}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acdff0320b27e8449c475c351deee0df7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdff0320b27e8449c475c351deee0df7">&#9670;&nbsp;</a></span>name</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string LibBase::name</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6947dafab8959b6fcd9f9d29f9478c48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6947dafab8959b6fcd9f9d29f9478c48">&#9670;&nbsp;</a></span>random</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uniform_real_distribution&lt;double&gt; LibBase::random =std::uniform_real_distribution&lt;double&gt;(-1.0, 1.0)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 </div>

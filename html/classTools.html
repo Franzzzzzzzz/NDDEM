@@ -239,6 +239,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ae1c9d6305ea280d7be9a011056d5f9bc"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTools.html#ae1c9d6305ea280d7be9a011056d5f9bc">vSubScaled</a> (<a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;res, double v, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;<a class="el" href="pointer_8h.html#aeeddce917cf130d62c370b8f216026dd">a</a>)</td></tr>
 <tr class="memdesc:ae1c9d6305ea280d7be9a011056d5f9bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Subtraction of a scaled vector <img class="formulaInl" alt="$ res := res - v*a$" src="form_7.png"/>.  <a href="classTools.html#ae1c9d6305ea280d7be9a011056d5f9bc">More...</a><br /></td></tr>
 <tr class="separator:ae1c9d6305ea280d7be9a011056d5f9bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0ad724ced1b1da69fca5b29334af380b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTools.html#a0ad724ced1b1da69fca5b29334af380b">vEvolveOmega</a> (<a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;Omega, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;A, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Iinv, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Mnew, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;Mold, double dtover2)</td></tr>
+<tr class="separator:a0ad724ced1b1da69fca5b29334af380b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89a2ebf49857c07c3e555e582d745ef4"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classTools.html#a89a2ebf49857c07c3e555e582d745ef4">CayleyUpdateOrientation</a> (<a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;R, <a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;<a class="el" href="group__DEM.html#ga52b72596f946f6e47a9c5c9079071431ae358f8d850aa0de45e1a1996e67d9bc5">omega</a>, double dt)</td></tr>
+<tr class="separator:a89a2ebf49857c07c3e555e582d745ef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader">Faster vector operations with error corrections (Kahan summation algorithm)</div></td></tr>
 <tr><td colspan="2"><div class="groupText"><p>These vector or matrix operations are working in place, perform multiple operations at once, and are designed to use error correction across multiple calls. </p>
 </div></td></tr>
@@ -378,6 +382,57 @@ Symetric matrix are not really needed anywhere, but would store only the top rig
 </ul>
 </dd></dl>
 </div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="a89a2ebf49857c07c3e555e582d745ef4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89a2ebf49857c07c3e555e582d745ef4">&#9670;&nbsp;</a></span>CayleyUpdateOrientation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int d&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void <a class="el" href="classTools.html">Tools</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::CayleyUpdateOrientation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>R</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>omega</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>dt</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Evolve the angular velocity using the formula <img class="formulaInl" alt="$ \Omega := \Omega + \Lambda I^{-1} \Lambda^T M $" src="form_8.png"/> where <img class="formulaInl" alt="$ FROM HERE ON THE COMMENT IS AI GENERATED. \Lambda_{ij} = A_{p(i,1)p(j,1)}A_{p(i,2)p(j,2)}-A_{p(i,1)p(j,2)}A_{p(i,2)p(j,1)} $" src="form_9.png"/> and <img class="formulaInl" alt="$ p(i) $" src="form_10.png"/> is the pair of indices corresponding to the i-th component of the skew-symmetric matrix, cf. the class description for more details on matrix storage. This is used to evolve the angular velocity of a particle with a non-scalar inertia tensor, and is based on the formula given in the paper by David Baraff, "Rigid Body Simulation", SIGGRAPH 1997, section 4.3. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dt</td><td>Update the orientation using the Cayley formula, cf. the class description </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a2a204dc93b5939f9efa8778dd1e565c3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2a204dc93b5939f9efa8778dd1e565c3">&#9670;&nbsp;</a></span>clear()</h2>
 
@@ -1139,6 +1194,68 @@ template&lt;int d&gt; </div>
 </div><div class="memdoc">
 
 <p>Division of a vector by a scalar in-place. </p>
+
+</div>
+</div>
+<a id="a0ad724ced1b1da69fca5b29334af380b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ad724ced1b1da69fca5b29334af380b">&#9670;&nbsp;</a></span>vEvolveOmega()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int d&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void <a class="el" href="classTools.html">Tools</a>&lt; <a class="el" href="group__Texturing.html#ga234b9e563972a04e7cf0b991133f81fd">d</a> &gt;::vEvolveOmega </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gae570fe4d2fd13665912fabd3abd276b2">v1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>Omega</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>A</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>Iinv</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>Mnew</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__DEM.html#gaa8e117446fe5e1ed1b76ff4dcfd83a89">cv1d</a> &amp;&#160;</td>
+          <td class="paramname"><em>Mold</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>dtover2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

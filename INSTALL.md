@@ -29,6 +29,7 @@ Once the server is running, navigate using your favorite browser (only Firefox a
 
 # External Libraries and resources included in the sources
 - NrrdIO-1.11.0: Distributed under LGPLv2. Consult the file src/NrrdIO-1.11.0-src/LICENSE_lgpl-2.1.txt for more information, or the project website: http://teem.sourceforge.net/nrrd/index.html
+- Eigen: Distributed under the Mozilla Public License Version 2.0. (see `src/Eigen`). https://gitlab.com/libeigen/eigen/
 - gzip: Distributed under the Boost Software License, Version 1.0.
 - zlib: Distributed under the Boost Software License, Version 1.0.
 - httplib.h: Distributed under MIT License. https://github.com/yhirose/cpp-httplib

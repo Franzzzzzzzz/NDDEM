@@ -81,16 +81,17 @@ $(function() {
  <div class="center">
   <img src="classReader.png" usemap="#Reader_map" alt=""/>
   <map id="Reader_map" name="Reader_map">
-<area href="classInteractiveReader.html" alt="InteractiveReader" shape="rect" coords="0,56,188,80"/>
-<area href="classLiggghtsReader.html" alt="LiggghtsReader" shape="rect" coords="198,56,386,80"/>
-<area href="classMercuryReader.html" alt="MercuryReader" shape="rect" coords="693,56,881,80"/>
-<area href="classNDDEMReader.html" alt="NDDEMReader" shape="rect" coords="891,56,1079,80"/>
-<area href="classYadeReader.html" alt="YadeReader" shape="rect" coords="1089,56,1277,80"/>
-<area href="classLiggghtsReader__contacts.html" alt="LiggghtsReader_contacts" shape="rect" coords="99,112,287,136"/>
-<area href="classLiggghtsReader__particles.html" alt="LiggghtsReader_particles" shape="rect" coords="297,112,485,136"/>
-<area href="classMercuryReader__data__contacts.html" alt="MercuryReader_data_contacts" shape="rect" coords="495,112,683,136"/>
-<area href="classMercuryReader__data__particles.html" alt="MercuryReader_data_particles" shape="rect" coords="693,112,881,136"/>
-<area href="classMercuryReader__vtu__particles.html" alt="MercuryReader_vtu_particles" shape="rect" coords="891,112,1079,136"/>
+<area href="classCSV__Reader.html" alt="CSV_Reader" shape="rect" coords="0,56,188,80"/>
+<area href="classInteractiveReader.html" alt="InteractiveReader" shape="rect" coords="198,56,386,80"/>
+<area href="classLiggghtsReader.html" alt="LiggghtsReader" shape="rect" coords="396,56,584,80"/>
+<area href="classMercuryReader.html" alt="MercuryReader" shape="rect" coords="891,56,1079,80"/>
+<area href="classNDDEMReader.html" alt="NDDEMReader" shape="rect" coords="1089,56,1277,80"/>
+<area href="classYadeReader.html" alt="YadeReader" shape="rect" coords="1287,56,1475,80"/>
+<area href="classLiggghtsReader__contacts.html" alt="LiggghtsReader_contacts" shape="rect" coords="297,112,485,136"/>
+<area href="classLiggghtsReader__particles.html" alt="LiggghtsReader_particles" shape="rect" coords="495,112,683,136"/>
+<area href="classMercuryReader__data__contacts.html" alt="MercuryReader_data_contacts" shape="rect" coords="693,112,881,136"/>
+<area href="classMercuryReader__data__particles.html" alt="MercuryReader_data_particles" shape="rect" coords="891,112,1079,136"/>
+<area href="classMercuryReader__vtu__particles.html" alt="MercuryReader_vtu_particles" shape="rect" coords="1089,112,1277,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -151,17 +152,17 @@ Public Attributes</h2></td></tr>
 <tr class="separator:a193d05da38524ffb275af65e9c55c712"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a656496d748c6f92e87670f333a828a6f"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classReader.html#a656496d748c6f92e87670f333a828a6f">curts</a> =-1</td></tr>
 <tr class="separator:a656496d748c6f92e87670f333a828a6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a202a827b6bf38550ed12a759745fcbef"><td class="memItemLeft" >struct {</td></tr>
-<tr class="memitem:af6822e77144d90d525dc7b736a193bc8"><td class="memItemLeft" >&#160;&#160;&#160;double&#160;&#160;&#160;<a class="el" href="classReader.html#aae7050815dd824441ddceba8ad43ee2f">initial</a> = 0</td></tr>
-<tr class="separator:af6822e77144d90d525dc7b736a193bc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a843bb4c68025717abd942a965f81a397"><td class="memItemLeft" >&#160;&#160;&#160;double&#160;&#160;&#160;<a class="el" href="classReader.html#ae3e3a4f3ab05910bb77f0951e4e97584">delta</a> = 1</td></tr>
-<tr class="separator:a843bb4c68025717abd942a965f81a397"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af8025f78be4cfad2d0d2527b41ab85ac"><td class="memItemLeft" >&#160;&#160;&#160;int&#160;&#160;&#160;<a class="el" href="classReader.html#a6f41f0d8f91bbcc8a19b88ca09a79bb1">numts</a> = -1</td></tr>
-<tr class="separator:af8025f78be4cfad2d0d2527b41ab85ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf856e72eaf6caaafe4adf98a2e9690b"><td class="memItemLeft" >&#160;&#160;&#160;bool&#160;&#160;&#160;<a class="el" href="classReader.html#aa5ee1a40b9cc040b5dc447921f00e18f">ismultifile</a> = false</td></tr>
-<tr class="separator:abf856e72eaf6caaafe4adf98a2e9690b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a202a827b6bf38550ed12a759745fcbef"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classReader.html#a202a827b6bf38550ed12a759745fcbef">filenumbering</a></td></tr>
-<tr class="separator:a202a827b6bf38550ed12a759745fcbef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51ecddd094777131d527d09a80d7077d"><td class="memItemLeft" >struct {</td></tr>
+<tr class="memitem:a963843591a845b3a679d9afa5c8790da"><td class="memItemLeft" >&#160;&#160;&#160;double&#160;&#160;&#160;<a class="el" href="classReader.html#aae7050815dd824441ddceba8ad43ee2f">initial</a> = 0</td></tr>
+<tr class="separator:a963843591a845b3a679d9afa5c8790da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5601f51dfb1fe16edfa692a6c8e6b104"><td class="memItemLeft" >&#160;&#160;&#160;double&#160;&#160;&#160;<a class="el" href="classReader.html#ae3e3a4f3ab05910bb77f0951e4e97584">delta</a> = 1</td></tr>
+<tr class="separator:a5601f51dfb1fe16edfa692a6c8e6b104"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d36d16828f43168dec354a7e4491cd2"><td class="memItemLeft" >&#160;&#160;&#160;int&#160;&#160;&#160;<a class="el" href="classReader.html#a6f41f0d8f91bbcc8a19b88ca09a79bb1">numts</a> = -1</td></tr>
+<tr class="separator:a9d36d16828f43168dec354a7e4491cd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a0afd9c64ab8dbaf3c4d4dd2dcee914"><td class="memItemLeft" >&#160;&#160;&#160;bool&#160;&#160;&#160;<a class="el" href="classReader.html#aa5ee1a40b9cc040b5dc447921f00e18f">ismultifile</a> = false</td></tr>
+<tr class="separator:a5a0afd9c64ab8dbaf3c4d4dd2dcee914"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51ecddd094777131d527d09a80d7077d"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classReader.html#a51ecddd094777131d527d09a80d7077d">filenumbering</a></td></tr>
+<tr class="separator:a51ecddd094777131d527d09a80d7077d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -404,7 +405,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classMercuryReader.html#a3a92c0c8fb705c8ad2adcf9d0d371be8">MercuryReader</a>.</p>
+<p>Reimplemented in <a class="el" href="classMercuryReader.html#a3a92c0c8fb705c8ad2adcf9d0d371be8">MercuryReader</a>, and <a class="el" href="classCSV__Reader.html#af2380a5cac59adde08db16d82a3053dd">CSV_Reader</a>.</p>
 
 </div>
 </div>
@@ -507,7 +508,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classNDDEMReader.html#a2be0db176181c9a8ad3a40feb033094d">NDDEMReader</a>, and <a class="el" href="classMercuryReader.html#a1012abb3c81a075d10f5c2555b41491d">MercuryReader</a>.</p>
+<p>Reimplemented in <a class="el" href="classNDDEMReader.html#a2be0db176181c9a8ad3a40feb033094d">NDDEMReader</a>, <a class="el" href="classMercuryReader.html#a1012abb3c81a075d10f5c2555b41491d">MercuryReader</a>, and <a class="el" href="classCSV__Reader.html#a10962861390c192cae76cde5a805ee42">CSV_Reader</a>.</p>
 
 </div>
 </div>
@@ -588,7 +589,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Reimplemented in <a class="el" href="classYadeReader.html#a2cf25f19b43b9bbc99b043804502df42">YadeReader</a>, <a class="el" href="classNDDEMReader.html#a4a7f933bebb401c900e3624bcd784f27">NDDEMReader</a>, <a class="el" href="classMercuryReader__data__particles.html#a4134eb83870a6d7bcb6989fe84774113">MercuryReader_data_particles</a>, <a class="el" href="classMercuryReader__vtu__particles.html#a82baae025535e3a57ced156392c47711">MercuryReader_vtu_particles</a>, <a class="el" href="classLiggghtsReader__contacts.html#af91607012b1c09dcf53626da091cde12">LiggghtsReader_contacts</a>, <a class="el" href="classLiggghtsReader.html#aaaee490c7c2c2afd5b322d04bd2e1246">LiggghtsReader</a>, and <a class="el" href="classInteractiveReader.html#ad04c5ce67ad72fd9c215977a02ebd8a2">InteractiveReader</a>.</p>
+<p>Reimplemented in <a class="el" href="classYadeReader.html#a2cf25f19b43b9bbc99b043804502df42">YadeReader</a>, <a class="el" href="classNDDEMReader.html#a4a7f933bebb401c900e3624bcd784f27">NDDEMReader</a>, <a class="el" href="classMercuryReader__data__particles.html#a4134eb83870a6d7bcb6989fe84774113">MercuryReader_data_particles</a>, <a class="el" href="classMercuryReader__vtu__particles.html#a82baae025535e3a57ced156392c47711">MercuryReader_vtu_particles</a>, <a class="el" href="classLiggghtsReader__contacts.html#af91607012b1c09dcf53626da091cde12">LiggghtsReader_contacts</a>, <a class="el" href="classLiggghtsReader.html#aaaee490c7c2c2afd5b322d04bd2e1246">LiggghtsReader</a>, <a class="el" href="classInteractiveReader.html#ad04c5ce67ad72fd9c215977a02ebd8a2">InteractiveReader</a>, and <a class="el" href="classCSV__Reader.html#a8cce5ecbc39b6ca06eddb23c001e682d">CSV_Reader</a>.</p>
 
 </div>
 </div>
@@ -897,8 +898,8 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a202a827b6bf38550ed12a759745fcbef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a202a827b6bf38550ed12a759745fcbef">&#9670;&nbsp;</a></span></h2>
+<a id="a51ecddd094777131d527d09a80d7077d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51ecddd094777131d527d09a80d7077d">&#9670;&nbsp;</a></span></h2>
 
 <div class="memitem">
 <div class="memproto">

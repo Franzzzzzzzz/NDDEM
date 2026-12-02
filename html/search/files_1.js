@@ -1,23 +1,11 @@
 var searchData=
 [
-  ['bandmatrix_2eh_19746',['BandMatrix.h',['../BandMatrix_8h.html',1,'']]],
-  ['base64_2ehpp_19747',['base64.hpp',['../base64_8hpp.html',1,'']]],
-  ['base_5fclass_2ehpp_19748',['base_class.hpp',['../base__class_8hpp.html',1,'']]],
-  ['basicpreconditioners_2eh_19749',['BasicPreconditioners.h',['../BasicPreconditioners_8h.html',1,'']]],
-  ['bdcsvd_2eh_19750',['BDCSVD.h',['../BDCSVD_8h.html',1,'']]],
-  ['benchmark_2eh_19751',['Benchmark.h',['../Benchmark_8h.html',1,'']]],
-  ['bfloat16_2eh_19752',['BFloat16.h',['../BFloat16_8h.html',1,'']]],
-  ['bicgstab_2eh_19753',['BiCGSTAB.h',['../BiCGSTAB_8h.html',1,'']]],
-  ['biginteger_2eh_19754',['biginteger.h',['../biginteger_8h.html',1,'']]],
-  ['binary_2ehpp_19755',['binary.hpp',['../binary_8hpp.html',1,'']]],
-  ['binaryfunctors_2eh_19756',['BinaryFunctors.h',['../BinaryFunctors_8h.html',1,'']]],
-  ['bitset_2ehpp_19757',['bitset.hpp',['../bitset_8hpp.html',1,'']]],
-  ['blas_2eh_19758',['blas.h',['../blas_8h.html',1,'']]],
-  ['blasutil_2eh_19759',['BlasUtil.h',['../BlasUtil_8h.html',1,'']]],
-  ['block_2eh_19760',['Block.h',['../Block_8h.html',1,'']]],
-  ['blockhouseholder_2eh_19761',['BlockHouseholder.h',['../BlockHouseholder_8h.html',1,'']]],
-  ['blockmethods_2eh_19762',['BlockMethods.h',['../BlockMethods_8h.html',1,'']]],
-  ['booleanredux_2eh_19763',['BooleanRedux.h',['../BooleanRedux_8h.html',1,'']]],
-  ['boost_5fvariant_2ehpp_19764',['boost_variant.hpp',['../boost__variant_8hpp.html',1,'']]],
-  ['boundaries_2eh_19765',['Boundaries.h',['../Boundaries_8h.html',1,'']]]
+  ['base64_2ehpp_5807',['base64.hpp',['../base64_8hpp.html',1,'']]],
+  ['base_5fclass_2ehpp_5808',['base_class.hpp',['../base__class_8hpp.html',1,'']]],
+  ['benchmark_2eh_5809',['Benchmark.h',['../Benchmark_8h.html',1,'']]],
+  ['biginteger_2eh_5810',['biginteger.h',['../biginteger_8h.html',1,'']]],
+  ['binary_2ehpp_5811',['binary.hpp',['../binary_8hpp.html',1,'']]],
+  ['bitset_2ehpp_5812',['bitset.hpp',['../bitset_8hpp.html',1,'']]],
+  ['boost_5fvariant_2ehpp_5813',['boost_variant.hpp',['../boost__variant_8hpp.html',1,'']]],
+  ['boundaries_2eh_5814',['Boundaries.h',['../Boundaries_8h.html',1,'']]]
 ];

@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['colamd_19712',['Colamd',['../namespaceinternal_1_1Colamd.html',1,'internal']]],
-  ['internal_19713',['internal',['../namespaceinternal.html',1,'']]]
+  ['json_5fliterals_5789',['json_literals',['../namespaceliterals_1_1json__literals.html',1,'literals']]],
+  ['literals_5790',['literals',['../namespaceliterals.html',1,'']]]
 ];

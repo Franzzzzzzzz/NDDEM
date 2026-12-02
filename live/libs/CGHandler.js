@@ -16,8 +16,23 @@ export function add_cg_mesh(width, height, scene) {
     cg_mesh.position.z = -1;
     scene.add( cg_mesh );
 }
+export function add_cg_mesh_translate(width, height, offx, offy, offz, scene) {
+    let geometry = new THREE.PlaneGeometry( width, height );
+    let material = new THREE.MeshBasicMaterial( {color: 0xffffff, side: THREE.DoubleSide} );
+    material.transparent = true;
+    cg_mesh = new THREE.Mesh( geometry, material );
+    cg_mesh.position.z = offz;
+    cg_mesh.position.x = offx;
+    cg_mesh.position.y = offy;
+    cg_mesh.material.transparent = true;
+    cg_mesh.material.depthWrite = false;
+    cg_mesh.material.depthTest = true;
+    cg_mesh.material.alphaTest = 0.005;
+    cg_mesh.material.needsUpdate = true;
+    scene.add( cg_mesh );
+}
 
-export function update_2d_cg_field(S, params) {
+export function update_2d_cg_field(S, params, flipped=false) {
     if ( params.cg_opacity > 0 ) { 
         S.cg_param_read_timestep(0) ;
         S.cg_process_timestep(0,false) ;
@@ -152,6 +167,11 @@ export function update_2d_cg_field(S, params) {
             lut.units = 'Shear stress (N/m<sup>'+String(params.dimension-1)+'</sup>)';
         }
         
+        console.assert(size === params.cg_width * params.cg_height);
+        console.assert(data.length === 4 * size);
+        console.assert(val.length === size);
+        console.assert(data instanceof Uint8Array);
+        
         // update colorbar
         lut.opacity = params.cg_opacity;
         COLORBAR.renderColorbar(lut);
@@ -162,8 +182,8 @@ export function update_2d_cg_field(S, params) {
             const r = Math.floor( color.r * 255 );
             const g = Math.floor( color.g * 255 );
             const b = Math.floor( color.b * 255 );
-            const stride = i * 4;
-            data[ stride     ] = r;//parseInt(val[i]/maxVal*255);
+            const stride = 4 * i
+            data[ stride     ] = r; //parseInt(val[i]/maxVal*255);
             data[ stride + 1 ] = g;
             data[ stride + 2 ] = b;
             if ( val[i] === 0 ) {
@@ -177,10 +197,21 @@ export function update_2d_cg_field(S, params) {
                     data[ stride + 3 ] = parseInt(255 * Math.pow(alpha[i]*params.cg_opacity,0.2));
                 }
             }
-
-
         }
-        const texture = new THREE.DataTexture( data, params.cg_width, params.cg_height );
+        /*for (let i = 0; i < size; i++) {
+            const x = i % params.cg_width;
+            const y = Math.floor(i / params.cg_width);
+            { 
+                const stride = 4 * i;
+
+                data[stride    ] = 255 * x / (params.cg_width - 1);
+                data[stride + 1] = 255 * y / (params.cg_width - 1);
+                data[stride + 2] = 0;
+                data[stride + 3] = 255;
+            }
+        }*/
+        
+        const texture = new THREE.DataTexture( data, params.cg_height, params.cg_width );
         // texture.magFilter = THREE.LinearFilter; // smooth the data artifically
         texture.needsUpdate = true;
         cg_mesh.material.map = texture;

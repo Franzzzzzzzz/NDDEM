@@ -67,7 +67,6 @@ $(function() {
 <li>d
 : <a class="el" href="group__CoarseGraining.html#ga2b9bbeeb845f1b6ec627d2400f668480">CGPoint</a>
 , <a class="el" href="group__CoarseGraining.html#ga88086b32fb8eb340560c00ad3f132937">Coarsing</a>
-, <a class="el" href="unionEigen_1_1internal_1_1Packet.html#ac7106df37783ca7e863f2aac2d77b40e">Eigen::internal::Packet</a>
 , <a class="el" href="unionGenericValue_1_1Number.html#a7ca3ad492fff303586d241eb0d17c242">GenericValue&lt; Encoding, Allocator &gt;::Number</a>
 , <a class="el" href="structinternal_1_1Hasher_1_1Number.html#a2ccd7098c4c22f893351670f2b09176d">internal::Hasher&lt; Encoding, Allocator &gt;::Number</a>
 , <a class="el" href="classLibBase.html#ab54913273a5ae3856779043d450f4e94">LibBase</a>
@@ -77,17 +76,17 @@ $(function() {
 , <a class="el" href="classinternal_1_1Double.html#a9ed5b5245664da8abe6cdeefaed6452e">internal::Double</a>
 </li>
 <li>damping
-: <a class="el" href="classParameters.html#a7f2747aaec0e728e9b02dd90bd5f3f2c">Parameters&lt; d &gt;</a>
+: <a class="el" href="classParameters.html#a88dfe15ccf77142f64ef6219513872fc">Parameters&lt; d, inertiatensor &gt;</a>
 </li>
 <li>data
 : <a class="el" href="structauto__deleter.html#a7c75a965dd01e6ac965b930a75ea3659">auto_deleter&lt; T &gt;</a>
 , <a class="el" href="structcereal_1_1BinaryData.html#a0bac12b9a4e870dfb89a73d6731f9109">cereal::BinaryData&lt; T &gt;</a>
 , <a class="el" href="group__CoarseGraining.html#ga884bf9b4d9d9f5ae124c13cb353540f3">Coarsing</a>
+, <a class="el" href="classCSV__Reader.html#ae8c5f0ba62946ba46f83f8916d4a430e">CSV_Reader</a>
 , <a class="el" href="classDatafile.html#a6877b85b0c64d1af70d0cbffed1ccdc1">Datafile</a>
-, <a class="el" href="classEigen_1_1internal_1_1plainobjectbase__evaluator__data.html#a6f27c1d3e06f6cd0cbae5d437d717026">Eigen::internal::plainobjectbase_evaluator_data&lt; Scalar, OuterStride &gt;</a>
-, <a class="el" href="classEigen_1_1internal_1_1plainobjectbase__evaluator__data_3_01Scalar_00_01Dynamic_01_4.html#a0d6a023445cd118eb928bc9559e1473a">Eigen::internal::plainobjectbase_evaluator_data&lt; Scalar, Dynamic &gt;</a>
 , <a class="el" href="classInteractiveReader.html#a36d5c77758e527f71db00935528d86b4">InteractiveReader</a>
 , <a class="el" href="classLibBase.html#aa1d8bcdc2d2b4491db9465d124b23311">LibBase</a>
+, <a class="el" href="classLibShape.html#af18a340c03302ced1aa1aa655a1eee27">LibShape</a>
 , <a class="el" href="classLiggghtsReader.html#aeedc772340eb4bdbe7d936483c6e4854">LiggghtsReader</a>
 , <a class="el" href="classMercuryReader__data__contacts.html#aa5a98f725ed8d9b497a4a4d0e57c1ab8">MercuryReader_data_contacts</a>
 , <a class="el" href="classMercuryReader__data__particles.html#a1d75e5d4bbbe2d39fe1d2462f1ae9016">MercuryReader_data_particles</a>
@@ -147,8 +146,8 @@ $(function() {
 : <a class="el" href="classdetail_1_1lexer.html#aa2782d9aa331282f4342a579339a7040">detail::lexer&lt; BasicJsonType, InputAdapterType &gt;</a>
 </li>
 <li>def
-: <a class="el" href="classContactList.html#a1604f7433ecf8434f84870d2f26018a4">ContactList&lt; d &gt;</a>
-, <a class="el" href="classContactListMesh.html#a0b94075544e114eac48b272098753ec1">ContactListMesh&lt; d &gt;</a>
+: <a class="el" href="classContactList.html#aa7231100fc760980b0315a49ba49f1ca">ContactList&lt; d, inertiatensor &gt;</a>
+, <a class="el" href="classContactListMesh.html#ab3dadb69ad95294d922404b13913e88f">ContactListMesh&lt; d, inertiatensor &gt;</a>
 </li>
 <li>default_density
 : <a class="el" href="structParam.html#a36deac433146adc1eee0e5ad408e2adf">Param</a>
@@ -171,39 +170,33 @@ $(function() {
 <li>deflateFilled
 : <a class="el" href="classTinyPngOut.html#a5e4ff1412b11d926a81cc956c7befca7">TinyPngOut</a>
 </li>
-<li>degree
-: <a class="el" href="structinternal_1_1Colamd_1_1RowStructure.html#a454b9db761840ca25b473e92aa44177d">internal::Colamd::RowStructure&lt; IndexType &gt;</a>
-</li>
-<li>degree_next
-: <a class="el" href="structinternal_1_1Colamd_1_1ColStructure.html#a8430e726e7770e66b139d897405ad6be">internal::Colamd::ColStructure&lt; IndexType &gt;</a>
-</li>
 <li>delayed
-: <a class="el" href="classMultiproc.html#a633287157aa869a2e2fb7e65f0970411">Multiproc&lt; d &gt;</a>
+: <a class="el" href="classMultiproc.html#ab6b41e25e592dede01af79fdd9f7582b">Multiproc&lt; d, inertiatensor &gt;</a>
 </li>
 <li>delayed_size
-: <a class="el" href="classMultiproc.html#a05b600c1fbe8f458d43716d47c43632a">Multiproc&lt; d &gt;</a>
+: <a class="el" href="classMultiproc.html#aeca1efc064cef7bb3a22a5f290882f47">Multiproc&lt; d, inertiatensor &gt;</a>
 </li>
 <li>delayedj
-: <a class="el" href="classMultiproc.html#aceac9fea800bcc7589415e716cde5b02">Multiproc&lt; d &gt;</a>
+: <a class="el" href="classMultiproc.html#a0a351665555c9b0842d7d24c252a0b01">Multiproc&lt; d, inertiatensor &gt;</a>
 </li>
 <li>delayedwall
-: <a class="el" href="classMultiproc.html#a531208296bfc8d24619ac6eda7b3797a">Multiproc&lt; d &gt;</a>
+: <a class="el" href="classMultiproc.html#aa2fe4cea7107481c11529acfc24dc061">Multiproc&lt; d, inertiatensor &gt;</a>
 </li>
 <li>delayedwall_size
-: <a class="el" href="classMultiproc.html#a4ea378fcbc3be22a2afe8744df23d9db">Multiproc&lt; d &gt;</a>
+: <a class="el" href="classMultiproc.html#a61f229be3b23bf16af8a53d53816fa61">Multiproc&lt; d, inertiatensor &gt;</a>
 </li>
 <li>delayedwallj
-: <a class="el" href="classMultiproc.html#aec88aed3142b48dade49aa0daa32037a">Multiproc&lt; d &gt;</a>
+: <a class="el" href="classMultiproc.html#ab4c1b174f5cca3977c7943f5b4f6aa6f">Multiproc&lt; d, inertiatensor &gt;</a>
 </li>
 <li>deleter
 : <a class="el" href="structauto__deleter.html#a306ab6a225284bd12cae5374fea13fe3">auto_deleter&lt; T &gt;</a>
 </li>
 <li>delta
 : <a class="el" href="classBoundary.html#aff80d4493e122cb17d74abce445cecb0">Boundary&lt; d &gt;</a>
-, <a class="el" href="classCells.html#a5ea08c9fa5edd3b45a2f369b73ceecbf">Cells&lt; d &gt;</a>
+, <a class="el" href="classCells.html#a1c072f1eff26cf375517ecd2e1fd79d2">Cells&lt; d, inertiatensor &gt;</a>
 </li>
 <li>Delta
-: <a class="el" href="classCells.html#ad70f16832036ecaef0a8ef1eb298586f">Cells&lt; d &gt;</a>
+: <a class="el" href="classCells.html#abe335ff20a0814d7cc951b7ad129539c">Cells&lt; d, inertiatensor &gt;</a>
 </li>
 <li>delta
 : <a class="el" href="classDatafile.html#af1a6310e1cd2aa8642c0054ad17722e5">Datafile</a>
@@ -228,14 +221,6 @@ $(function() {
 <li>dependenciesValidatorIndex
 : <a class="el" href="structinternal_1_1Schema_1_1Property.html#a8fe17f87aa205e912f3769873168224a">internal::Schema&lt; SchemaDocumentType &gt;::Property</a>
 </li>
-<li>digits
-: <a class="el" href="structstd_1_1numeric__limits_3_01Eigen_1_1bfloat16_01_4.html#ab317215b9bcdb33d87dcb230b7103fee">std::numeric_limits&lt; Eigen::bfloat16 &gt;</a>
-, <a class="el" href="structstd_1_1numeric__limits_3_01Eigen_1_1half_01_4.html#a91b8bad7187ffaf230ef371991797928">std::numeric_limits&lt; Eigen::half &gt;</a>
-</li>
-<li>digits10
-: <a class="el" href="structstd_1_1numeric__limits_3_01Eigen_1_1bfloat16_01_4.html#aad9076bd155630e569a3987d523a7d16">std::numeric_limits&lt; Eigen::bfloat16 &gt;</a>
-, <a class="el" href="structstd_1_1numeric__limits_3_01Eigen_1_1half_01_4.html#a7b371870b43b6b4c3a3e1cb07e3dbe60">std::numeric_limits&lt; Eigen::half &gt;</a>
-</li>
 <li>digits_
 : <a class="el" href="classinternal_1_1BigInteger.html#a0b505df38fedd862a748fe1e629d918a">internal::BigInteger</a>
 </li>
@@ -243,7 +228,8 @@ $(function() {
 : <a class="el" href="structParam.html#ace135dca36ea94d1703111429fd29f29">Param</a>
 </li>
 <li>dimension
-: <a class="el" href="classMercuryReader.html#a621d095e58d30cb6ba6d7af087103250">MercuryReader</a>
+: <a class="el" href="classCSV__Reader.html#a90f795051f4de27f7f786c33e09873d6">CSV_Reader</a>
+, <a class="el" href="classMercuryReader.html#a621d095e58d30cb6ba6d7af087103250">MercuryReader</a>
 , <a class="el" href="classNDDEMReader.html#a5f7a8d7bb19358f7f960e6ff0220b661">NDDEMReader</a>
 , <a class="el" href="classYadeReader.html#acf533c7c463265bd6b18bcaaadbcefb2">YadeReader</a>
 </li>
@@ -251,7 +237,7 @@ $(function() {
 : <a class="el" href="classMesh.html#a3df3578d0bd33fb7d4ba212b4d71954a">Mesh&lt; d &gt;</a>
 </li>
 <li>Directory
-: <a class="el" href="classParameters.html#a6fa8922d6670f3cfeaaaa538be2e1c15">Parameters&lt; d &gt;</a>
+: <a class="el" href="classParameters.html#a1d76965d6891fc0fb0e7a903666bd3e3">Parameters&lt; d, inertiatensor &gt;</a>
 </li>
 <li>DirectorySave
 : <a class="el" href="classTexturing.html#a468280d5be5684124c9314682bcf3a3a">Texturing&lt; d &gt;</a>
@@ -273,14 +259,14 @@ $(function() {
 : <a class="el" href="structParam.html#a0e3519f07ab1dbfc7d7f8890d2e5bcff">Param</a>
 </li>
 <li>dotvrelcn
-: <a class="el" href="classContacts.html#aa14159c50a53e9d6354023bc7eb0d6c6">Contacts&lt; d &gt;</a>
+: <a class="el" href="classContacts.html#a8e3f0a05ab452a1bcb1cf9a584c8c10e">Contacts&lt; d, inertiatensor &gt;</a>
 </li>
 <li>dst_
 : <a class="el" href="structGenericInsituStringStream.html#ab0e7a73638a7a8db81aa9b26714b0e3b">GenericInsituStringStream&lt; Encoding &gt;</a>
 </li>
 <li>dt
-: <a class="el" href="classParameters.html#a980a4800c7649a3b227bba551a53621d">Parameters&lt; d &gt;</a>
-, <a class="el" href="classSimulation.html#a2fe4bca258c4a054990e32ba791d7d00">Simulation&lt; d &gt;</a>
+: <a class="el" href="classParameters.html#a6630d6494e5d8d5668117c03aedd170a">Parameters&lt; d, inertiatensor &gt;</a>
+, <a class="el" href="classSimulation.html#a475b5f93e0fb3928bb60043d0a12dff5">Simulation&lt; d, inertiatensor &gt;</a>
 </li>
 <li>dump
 : <a class="el" href="classLiggghtsReader__contacts.html#a57f3294cb205bd865bc6c88957b0745d">LiggghtsReader_contacts</a>
@@ -288,7 +274,7 @@ $(function() {
 , <a class="el" href="structParam.html#a2dd6eb26139f0ec6a26365b289140fca">Param</a>
 </li>
 <li>dumps
-: <a class="el" href="classParameters.html#ae9dea3a3136542135ae052ff207f2aeb">Parameters&lt; d &gt;</a>
+: <a class="el" href="classParameters.html#a2eaefb4888850b816c2b0f1fecf5f7b1">Parameters&lt; d, inertiatensor &gt;</a>
 </li>
 <li>duration
 : <a class="el" href="classSpecificAction.html#acc7e0b9237c39523ba2694273650efc6">SpecificAction&lt; d &gt;</a>

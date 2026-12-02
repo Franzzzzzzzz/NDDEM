@@ -8,7 +8,7 @@
 #include <sstream>
 #include <optional>
 
-#ifdef EMSCRIPTEN
+#ifdef __EMSCRIPTEN__
     #include <emscripten.h>
     #include <emscripten/bind.h>
     using namespace emscripten ;
@@ -114,12 +114,18 @@ void CoarseGraining::setup_CG ()
         delete C ;
 
     C = new Coarsing (P.dim, P.boxes, P.boundaries, P.maxT) ;
+    if (P.eulerboxes.size()==3)
+        C->grid_orientation(P.eulerboxes, P.eulerboundaries) ; 
+    
     for (auto i : P.extrafields)
         C->add_extra_field(i.name, i.order, i.type) ;
-    //if (P.window == Windows::LucyND_Periodic)
-        C->setWindow(P.window, P.windowsize, P.periodicity, P.boxes, P.delta, P.boundaries) ;
-    //else
-    //    C->setWindow(P.window,P.windowsize) ;
+    
+    // Read the first timestep to process. Needed for some of the window cutoff calculation
+    P.read_timestep(P.skipT) ;
+    P.set_data (C->data) ;
+    
+    C->setWindow(P.window, P.shape, P.windowsize, P.periodicity, P.boxes, P.delta, P.boundaries, P.forcemc, P.n_mc, P.window_scaling, P.angularwindow, P.angularwindowsize) ;
+    C->Window->disp_name() ; 
     pipeline = C->set_flags(P.flags) ;
     auto extrafieldmap = C->grid_setfields() ;
     C->grid_neighbour() ;
@@ -192,12 +198,16 @@ void CoarseGraining::process_all ()
         C->cT=0 ; 
         C->pass_5() ; 
     }
+    
+    if (P.savewindow >= 0)
+        C->Window->export_window(P.save, C->CGP[P.savewindow].location, C->CGP[P.savewindow].orientation) ; 
 }
 //------------------------------------------------------
 void CoarseGraining::write ()
 {
     if (std::find(P.saveformat.begin(), P.saveformat.end(), "netCDF")!=P.saveformat.end())   C->write_netCDF(P.save) ;
     if (std::find(P.saveformat.begin(), P.saveformat.end(), "vtk")!=P.saveformat.end()) C->write_vtk (P.save) ;
+    if (std::find(P.saveformat.begin(), P.saveformat.end(), "csv")!=P.saveformat.end()) C->write_csv (P.save) ;
     if (std::find(P.saveformat.begin(), P.saveformat.end(), "mat")!=P.saveformat.end()) C->write_matlab(P.save, true) ;
     if (std::find(P.saveformat.begin(), P.saveformat.end(), "numpy")!=P.saveformat.end()) C->write_numpy(P.save, true) ;
 }
@@ -256,7 +266,7 @@ Vector2Djs CoarseGraining::get_spheres(int ts_abs)
     return to_js_array(res) ;
 }
 
-#ifdef EMSCRIPTEN
+#ifdef __EMSCRIPTEN__
 #ifdef USEBINDINGS
     #include "em_bindings.h"
 #endif
